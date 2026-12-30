@@ -8,7 +8,7 @@ export function HeroMessage() {
       <p className="inline-flex items-center rounded-full border border-accent-light/25 bg-night/70 px-3.5 py-1.5 font-label text-label-mono text-accent-light uppercase">
         {HERO_CONTENT.badge}
       </p>
-      <h1 className="font-display text-display-lg-mobile text-balance text-on-brand md:text-display-lg 2xl:text-[3.75rem] 2xl:leading-[4.25rem]">
+      <h1 className="font-display text-display-lg-mobile text-balance text-on-brand md:text-display-lg 2xl:text-[3.75rem] 2xl:leading-17">
         {HERO_CONTENT.titleStart} <span className="text-accent-light">{HERO_CONTENT.titleHighlight}</span>
       </h1>
       <p className="max-w-xl font-body text-body-lg text-pretty text-on-dark 2xl:max-w-2xl 2xl:text-xl 2xl:leading-8">{HERO_CONTENT.subtitle}</p>

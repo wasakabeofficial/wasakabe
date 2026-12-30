@@ -12,8 +12,8 @@ interface ChannelScreenProperties {
 export function ChannelScreen({ channels, activeIndex }: ChannelScreenProperties) {
   return (
     <div className="flex flex-col items-center">
-      <div className="w-full rounded-[2rem] border border-outline-strong/60 bg-linear-to-b from-surface-card to-night p-3 shadow-[0_40px_90px] shadow-black/50 sm:p-4">
-        <div className="relative grid min-h-112 overflow-hidden rounded-[1.25rem] bg-night sm:min-h-96 lg:min-h-112">
+      <div className="w-full rounded-4xl border border-outline-strong/60 bg-linear-to-b from-surface-card to-night p-3 shadow-[0_40px_90px] shadow-black/50 sm:p-4">
+        <div className="relative grid min-h-112 overflow-hidden rounded-lg bg-night sm:min-h-96 lg:min-h-112">
           {channels.map((channel, index) => (
             <ChannelBroadcast key={channel.identifier} channel={channel} position={index + 1} isActive={index === activeIndex} />
           ))}

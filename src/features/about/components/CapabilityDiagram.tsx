@@ -33,7 +33,7 @@ interface CapabilityDiagramProperties {
 /* Tres círculos que se juntan al bajar la página: donde se cruzan está la marca. */
 export function CapabilityDiagram({ groups, highlightedTitle, onHighlight }: CapabilityDiagramProperties) {
   return (
-    <div aria-hidden="true" className="relative mx-auto aspect-square w-full max-w-[30rem] [view-timeline:--about-diagram_block]">
+    <div aria-hidden="true" className="relative mx-auto aspect-square w-full max-w-120 [view-timeline:--about-diagram_block]">
       {groups.map((group) => (
         <div
           key={group.title}
