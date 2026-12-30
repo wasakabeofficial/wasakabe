@@ -234,3 +234,11 @@ Presenta a WASAKABE con el titular «Tres oficios. Una sola firma.» y un diagra
 Se eliminan las hojas de estilo sueltas: todo pasa a clases de Tailwind en cada componente. `styles.css` queda solo con el tema (colores, fuentes, fondos y animaciones) y los estilos del documento pasan a `index.html`.
 
 2026-12-30 14:33 - Claude, a petición de Alan
+
+---
+
+## Nueva sección Cómo trabajamos
+
+Las cuatro etapas suben como un despegue, unidas por una ruta punteada con un destello que la recorre; la última es el destino. Titular «Del diagnóstico al despegue.», que ahora comparte componente con el de Nosotros. En celular las etapas se apilan unidas por una línea.
+
+2026-12-30 14:37 - Claude, a petición de Alan

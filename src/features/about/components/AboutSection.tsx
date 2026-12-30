@@ -1,8 +1,7 @@
 import { useState } from "react";
-import { SectionContainer } from "../../../common/components";
+import { DisplayHeading, SectionContainer } from "../../../common/components";
 import { SECTION_ANCHORS } from "../../../common/constants";
 import { ABOUT_CONTENT, CAPABILITY_GROUPS } from "../constants/about-content";
-import { AboutHeadline } from "./AboutHeadline";
 import { CapabilityDiagram } from "./CapabilityDiagram";
 import { CapabilityItem } from "./CapabilityItem";
 
@@ -11,7 +10,7 @@ export function AboutSection() {
 
   return (
     <SectionContainer anchor={SECTION_ANCHORS.about} tone="alternate" layoutClassName="flex flex-col gap-16">
-      <AboutHeadline />
+      <DisplayHeading eyebrow={ABOUT_CONTENT.eyebrow} title={ABOUT_CONTENT.title} highlight={ABOUT_CONTENT.highlight} />
       <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
         <CapabilityDiagram groups={CAPABILITY_GROUPS} highlightedTitle={highlightedTitle} onHighlight={setHighlightedTitle} />
         <div className="flex flex-col items-start gap-gutter-lg">
