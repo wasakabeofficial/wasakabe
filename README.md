@@ -1,10 +1,10 @@
 # WASAKABE
 
-Sitio web empresarial de WASAKABE. En reconstrucción a partir de un diseño nuevo.
+Sitio web empresarial de WASAKABE.
 
 ## Stack
 
-React 19, TypeScript, Vite 8 y Tailwind CSS 4. El formulario de contacto guarda en Supabase y verifica el correo con `api/verify-email.js` (Vercel Functions).
+React 19, TypeScript, Vite 8 y Tailwind CSS 4. Iconos de Material Symbols y planeta del hero en WebGL2, sin librerías 3D.
 
 ## Empezar
 
@@ -13,29 +13,31 @@ npm install
 npm run dev
 ```
 
-La verificación de correo corre aparte en desarrollo:
-
-```bash
-node api/verify-email.js
-```
-
-## Variables de entorno (`.env`)
-
-| Variable | Uso |
-|----------|-----|
-| `VITE_SUPABASE_URL` | URL del proyecto de Supabase |
-| `VITE_SUPABASE_PUBLISHABLE_KEY` | Clave pública de Supabase |
-
 ## Estructura
 
 ```
-api/              Verificación de correo (serverless)
-public/           Logo, robots.txt y sitemap
-src/core/         Dominio: validación de correo e interfaces
-src/application/  Caso de uso de contacto
-src/infrastructure/  Supabase y verificadores
-src/presentation/ Páginas, hooks y composition root
+src/application/   Arma la página y elige las implementaciones
+src/features/      Una carpeta por sección (components, constants, hooks, lib, types)
+src/common/        Componentes y constantes compartidos
 ```
+
+Reglas:
+
+- La dependencia va en un solo sentido: `application → features → common`.
+- Una feature no importa de otra; lo que las conecta va en `application`.
+- Cada feature se usa desde fuera solo por su `index.ts`.
+- Nombres completos, sin abreviaturas (lo revisa ESLint).
+
+## Pendiente antes de publicar
+
+- Páginas de términos y aviso de privacidad (los enlaces del pie aún no llevan a nada).
+- El botón ES/EN solo cambia la etiqueta.
+- Los artículos del blog no existen todavía.
+- El formulario abre el correo del visitante; para enviarlo desde un servidor, crear otra implementación de `ContactMessageSender`.
+
+## Bitácora
+
+El historial de trabajo está en [DOCUMENTATION.md](DOCUMENTATION.md).
 
 ## Versión anterior
 

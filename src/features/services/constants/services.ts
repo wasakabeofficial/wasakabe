@@ -1,0 +1,46 @@
+import type { Service } from "../types/service";
+
+export const SERVICES: readonly Service[] = [
+  {
+    identifier: "digital-development",
+    title: "Desarrollo digital",
+    contactSubject: "Desarrollo digital",
+    description: "Software a la medida, páginas web, tiendas en línea, aplicaciones móviles y sistemas de gestión (ERP, CRM, punto de venta).",
+    symbol: "code",
+  },
+  {
+    identifier: "intelligence-data-cloud",
+    title: "Inteligencia artificial, datos y nube",
+    contactSubject: "IA, datos y nube",
+    description: "Automatización con IA, tableros de indicadores y servicios en la nube.",
+    symbol: "hub",
+  },
+  {
+    identifier: "cybersecurity",
+    title: "Ciberseguridad y monitoreo",
+    contactSubject: "Ciberseguridad",
+    description: "Monitoreo de infraestructura, escaneo de seguridad y hardening.",
+    symbol: "shield_lock",
+  },
+  {
+    identifier: "creative-production",
+    title: "Creatividad y producción",
+    contactSubject: "Creatividad y producción",
+    description: "Dirección creativa, producción audiovisual, identidad de marca y fotografía de producto y eventos.",
+    symbol: "movie",
+  },
+  {
+    identifier: "consulting-training",
+    title: "Consultoría y capacitación",
+    contactSubject: "Consultoría y capacitación",
+    description: "Estrategia de negocio, mejora de procesos, gestión de proyectos y formación de equipos.",
+    symbol: "school",
+  },
+  {
+    identifier: "administration-operation",
+    title: "Administración y operación",
+    contactSubject: "Administración y operación",
+    description: "Finanzas, contabilidad e impuestos, recursos humanos, legal y protección de datos, compras, inventarios y logística.",
+    symbol: "business_center",
+  },
+];

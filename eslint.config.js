@@ -18,5 +18,10 @@ export default defineConfig([
     languageOptions: {
       globals: globals.browser,
     },
+    rules: {
+      // Regla del proyecto: sin funciones ni variables abreviadas.
+      'id-length': ['error', { min: 2, properties: 'never' }],
+      'id-denylist': ['error', 'app', 'args', 'arr', 'btn', 'cfg', 'ctx', 'doc', 'el', 'err', 'evt', 'fn', 'gl', 'id', 'idx', 'img', 'msg', 'nav', 'num', 'obj', 'params', 'props', 'ref', 'req', 'res', 'str', 'tmp', 'val'],
+    },
   },
 ])

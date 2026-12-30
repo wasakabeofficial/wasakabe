@@ -1,0 +1,131 @@
+# Bitácora de trabajo — WASAKABE
+
+Cada entrada lleva título, descripción y "fecha y hora - quién lo realizó". Las horas son de la zona -06:00 y salen de los commits y del historial de la sesión de trabajo. Las entradas van de la más antigua a la más reciente.
+
+---
+
+## Análisis del proyecto y rama de trabajo
+
+Revisión del portafolio original (lint y build sin errores) y creación de la rama `feature/modificaciones` a partir de `main`.
+
+2026-12-30 10:56 - Claude
+
+---
+
+## Cambio de marca personal a sitio empresarial
+
+Prompt para rediseñar el sitio en Google Stitch con voz de empresa. Se quita la sección "Trayectoria", porque es experiencia personal y no de WASAKABE.
+
+2026-12-30 11:01 - Claude, con decisiones de Alan
+
+---
+
+## Color de marca y hero cinematográfico
+
+Paleta derivada del color `#112838`, con contraste comprobado, y planeta del hero con estilo de toma nocturna de cine.
+
+2026-12-30 11:16 - Claude, con decisiones de Alan
+
+---
+
+## Todo el sitio en tono oscuro y textos para cualquier giro
+
+Tras revisar el diseño generado en Stitch, se ajusta el prompt para que todas las secciones usen el color primario y para que los textos hablen a negocios de cualquier giro y tamaño, no solo de tecnología.
+
+2026-12-30 11:22 - Claude (prompt) y Alan (diseño en Stitch)
+
+---
+
+## Áreas de servicio
+
+Selección de las áreas que sí se ofrecen, agrupadas en seis tarjetas. Quedan fuera por ahora redes, servidores y soporte; producción musical y podcast; y mercadotecnia y ventas.
+
+2026-12-30 11:29 - Alan (selección) y Claude (textos)
+
+---
+
+## Primera limpieza del proyecto
+
+Se quitan las secciones del portafolio, los seis idiomas y la escena 3D anterior. En ese momento se conservan el formulario de contacto, la verificación de correo y las páginas legales.
+
+2026-12-30 12:39 - Claude
+
+---
+
+## Proyecto en blanco
+
+Commit `c31b47e`: incluye la limpieza anterior y además elimina el formulario, la verificación de correo, las páginas legales y los scripts. La versión anterior sigue completa en `main`.
+
+2026-12-30 12:45 - Alan
+
+---
+
+## Retiro de dependencias sin uso
+
+Commit `04b2ea6`: se quitan las dependencias de Supabase y Vercel de `package.json`.
+
+2026-12-30 12:47 - Alan
+
+---
+
+## Arquitectura por features
+
+`src/` queda en tres capas: `application` (arma la página), `features` (una carpeta por sección) y `common` (piezas compartidas). La dependencia va en un solo sentido: `application → features → common`. El formulario depende de la interfaz `ContactMessageSender`, no de una forma concreta de envío.
+
+2026-12-30 12:51 - Claude, a petición de Alan
+
+---
+
+## Sitio empresarial construido
+
+Navegación, hero con planeta en WebGL2, servicios, nosotros, proceso, canal, blog, contacto y pie de página, con los textos acordados. El formulario abre la aplicación de correo del visitante con el mensaje ya escrito.
+
+2026-12-30 12:52 - Claude
+
+---
+
+## Regla de nombres sin abreviar
+
+Reglas `id-length` e `id-denylist` en ESLint: el lint falla si una función o variable usa un nombre abreviado.
+
+2026-12-30 12:53 - Claude, regla de Alan
+
+---
+
+## Verificación y ajuste en móvil
+
+Lint y build sin errores, y revisión en navegador en escritorio y móvil. La luna del hero se reacomoda para que no tape el texto en pantallas angostas.
+
+2026-12-30 12:54 - Claude
+
+---
+
+## Documentación
+
+Creación de esta bitácora y actualización del `README.md` con la estructura nueva.
+
+2026-12-30 12:56 - Claude, a petición de Alan
+
+---
+
+## Archivos de `src/` sin código
+
+Se vacían todos los archivos de `src/`; quedan las carpetas y los nombres de la arquitectura por features. Las dos entradas sobre el sitio construido y su verificación ya no reflejan el código actual.
+
+2026-12-30 13:05 - Claude, a petición de Alan
+
+---
+
+## Diseño de Stitch aplicado
+
+Se lleva el código de Stitch a las features de `src/`, con sus textos, colores, tipografías e iconos. Cambios respecto al diseño: el planeta es WebGL2 propio (la imagen de Stitch exige iniciar sesión); el formulario abre el correo del visitante en vez de simular el envío; las redes apuntan a los perfiles reales; y hay menú en móvil.
+
+2026-12-30 13:11 - Claude, con el diseño de Alan en Stitch
+
+---
+
+## Subida a GitHub
+
+Commit y push de la arquitectura por features con el diseño aplicado a la rama `feature/modificaciones`.
+
+2026-12-30 13:12 - Claude, a petición de Alan

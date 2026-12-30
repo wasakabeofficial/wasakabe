@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+/* Tokens tomados de la configuración del diseño de Stitch. */
+@theme {
+  --color-brand: #112838;
+  --color-on-brand: #ffffff;
+  --color-night: #081622;
+  --color-primary: #7cc4e8;
+  --color-primary-deep: #9ed6f2;
+  --color-primary-tint: #1d435c;
+  --color-on-primary-tint: #7cc4e8;
+  --color-accent-light: #7cc4e8;
+  --color-on-accent-light: #081622;
+  --color-warm-light: #f4d9a0;
+  --color-surface: #112838;
+  --color-on-surface: #ffffff;
+  --color-surface-alt: #0c1f2d;
+  --color-surface-card: #17364a;
+  --color-on-surface-variant: #93aec0;
+  --color-on-dark: #c9dae6;
+  --color-outline: #285069;
+  --color-outline-strong: #3a6e8f;
+
+  --radius-sm: 8px;
+  --radius-base: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 96px;
+
+  --font-display: "Sora", sans-serif;
+  --font-headline: "Sora", sans-serif;
+  --font-title: "Sora", sans-serif;
+  --font-body: "Geist", sans-serif;
+  --font-label: "JetBrains Mono", monospace;
+
+  --text-display-lg: 52px;
+  --text-display-lg--line-height: 58px;
+  --text-display-lg--letter-spacing: -1.2px;
+  --text-display-lg--font-weight: 800;
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.5px;
+  --text-display-lg-mobile--font-weight: 800;
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.7px;
+  --text-headline-lg--font-weight: 700;
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.4px;
+  --text-headline-lg-mobile--font-weight: 700;
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: -0.2px;
+  --text-title-lg--font-weight: 700;
+  --text-title-md: 18px;
+  --text-title-md--line-height: 26px;
+  --text-title-md--letter-spacing: -0.1px;
+  --text-title-md--font-weight: 700;
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-md: 16px;
+  --text-body-md--line-height: 26px;
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 22px;
+  --text-label-lg: 15px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--font-weight: 600;
+  --text-label-mono: 12px;
+  --text-label-mono--line-height: 16px;
+  --text-label-mono--letter-spacing: 1.2px;
+  --text-label-mono--font-weight: 600;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 1px;
+  --text-label-sm--font-weight: 500;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-primary-tint);
+  color: var(--color-on-surface);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  overflow: hidden;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.bg-grid-44 {
+  background-image:
+    linear-gradient(to right, rgb(124 196 232 / 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(124 196 232 / 0.055) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.card-shadow {
+  box-shadow: 0 10px 30px rgb(8 22 34 / 0.35);
+}
+
+.card-shadow:hover {
+  box-shadow: 0 16px 40px rgb(8 22 34 / 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
