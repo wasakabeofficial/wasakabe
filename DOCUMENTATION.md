@@ -153,3 +153,11 @@ El mundo y su órbita crecen hasta llenar la pantalla y la escena de ciudad con 
 Commit y push de la órbita de servicios y el fondo de espacio a la rama `feature/modificaciones`.
 
 2026-12-30 13:42 - Claude, a petición de Alan
+
+---
+
+## Logotipo con acabado premium
+
+El cuadro azul con las letras WK se cambia por el monograma de la marca, redibujado como vector en metal con biseles a partir de `public/images/logo.png`. El nombre usa una tipografía extendida parecida a la del logo original, con una línea de acento en el azul de la paleta (el original es roja). Se ve igual en el encabezado y en el pie.
+
+2026-12-30 13:45 - Claude, a petición de Alan
