@@ -7,7 +7,10 @@ export function createSupabaseContactMessageSender(): ContactMessageSender {
     async send(message) {
       await requestSupabase("contact_messages", {
         method: "POST",
-        headers: { "Content-Type": "application/json", Prefer: "return=minimal" },
+        headers: {
+          "Content-Type": "application/json",
+          Prefer: "return=minimal",
+        },
         body: JSON.stringify({
           name: message.senderName,
           company: message.companyName,

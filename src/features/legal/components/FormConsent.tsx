@@ -13,18 +13,36 @@ export function FormConsent() {
   return (
     <div className="flex flex-col gap-gutter-md">
       <p className="text-brand/75">
-        {brand} (titular: {holder}), con domicilio en {address}, usa su nombre, empresa, correo y mensaje, ninguno sensible, para atender su solicitud y, salvo que se oponga, informarle de sus servicios. Para limitar su uso o revocar su
-        consentimiento escriba a {email}.
+        {brand} (titular: {holder}), con domicilio en {address}, usa su nombre,
+        empresa, correo y mensaje, ninguno sensible, para atender su solicitud
+        y, salvo que se oponga, informarle de sus servicios. Para limitar su uso
+        o revocar su consentimiento escriba a {email}.
       </p>
       <label className="flex cursor-pointer items-start gap-3 py-1 font-semibold">
-        <input type="checkbox" name="consent" value={LEGAL_VERSION} required className="size-5 shrink-0 cursor-pointer scheme-light accent-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand" />
+        <input
+          type="checkbox"
+          name="consent"
+          value={LEGAL_VERSION}
+          required
+          className="size-5 shrink-0 cursor-pointer scheme-light accent-brand focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+        />
         <span>
           He leído y acepto el{" "}
-          <a href={PRIVACY_NOTICE.path} target="_blank" rel="noreferrer" className={LINK_CLASSES}>
+          <a
+            href={PRIVACY_NOTICE.path}
+            target="_blank"
+            rel="noreferrer"
+            className={LINK_CLASSES}
+          >
             Aviso de Privacidad
           </a>{" "}
           y los{" "}
-          <a href={TERMS_OF_USE.path} target="_blank" rel="noreferrer" className={LINK_CLASSES}>
+          <a
+            href={TERMS_OF_USE.path}
+            target="_blank"
+            rel="noreferrer"
+            className={LINK_CLASSES}
+          >
             Términos y Condiciones
           </a>
           .

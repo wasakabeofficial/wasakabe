@@ -14,16 +14,37 @@ interface ContactSectionProperties {
   consent: ReactNode;
 }
 
-export function ContactSection({ messageSender, subjects, consent }: ContactSectionProperties) {
-  const { status, submitContactForm, startNewMessage } = useContactForm(messageSender);
+export function ContactSection({
+  messageSender,
+  subjects,
+  consent,
+}: ContactSectionProperties) {
+  const { status, submitContactForm, startNewMessage } =
+    useContactForm(messageSender);
 
   return (
-    <SectionContainer anchor={SECTION_ANCHORS.contact} tone="grid" layoutClassName="flex flex-col gap-12">
+    <SectionContainer
+      anchor={SECTION_ANCHORS.contact}
+      tone="grid"
+      layoutClassName="flex flex-col gap-12"
+    >
       <div className="flex flex-col items-center gap-10">
-        <DisplayHeading eyebrow={CONTACT_CONTENT.eyebrow} title={CONTACT_CONTENT.title} highlight={CONTACT_CONTENT.highlight} />
-        <p className="max-w-xl text-center font-body text-body-lg text-pretty text-on-dark">{CONTACT_CONTENT.description}</p>
+        <DisplayHeading
+          eyebrow={CONTACT_CONTENT.eyebrow}
+          title={CONTACT_CONTENT.title}
+          highlight={CONTACT_CONTENT.highlight}
+        />
+        <p className="max-w-xl text-center font-body text-body-lg text-pretty text-on-dark">
+          {CONTACT_CONTENT.description}
+        </p>
       </div>
-      <ContactLetter subjects={subjects} consent={consent} status={status} onSubmit={submitContactForm} onRestart={startNewMessage} />
+      <ContactLetter
+        subjects={subjects}
+        consent={consent}
+        status={status}
+        onSubmit={submitContactForm}
+        onRestart={startNewMessage}
+      />
     </SectionContainer>
   );
 }

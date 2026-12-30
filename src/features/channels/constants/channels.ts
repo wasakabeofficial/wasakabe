@@ -5,7 +5,8 @@ export const CHANNELS_CONTENT = {
   action: "Ver canal",
 } as const;
 
-export type ChannelIdentifier = "youtube" | "facebook" | "instagram" | "linkedin";
+export type ChannelIdentifier =
+  "youtube" | "facebook" | "instagram" | "linkedin";
 
 export interface Channel {
   identifier: ChannelIdentifier;

@@ -12,10 +12,20 @@ const TONE_CLASSES: Record<SectionContainerProperties["tone"], string> = {
   alternate: "bg-surface-alt",
 };
 
-export function SectionContainer({ anchor, tone, children, layoutClassName = "flex flex-col gap-12" }: SectionContainerProperties) {
+export function SectionContainer({
+  anchor,
+  tone,
+  children,
+  layoutClassName = "flex flex-col gap-12",
+}: SectionContainerProperties) {
   return (
-    <section id={anchor} className={`scroll-mt-20 border-t border-outline py-section ${TONE_CLASSES[tone]}`}>
-      <div className={`mx-auto max-w-6xl px-gutter-xl ${layoutClassName}`}>{children}</div>
+    <section
+      id={anchor}
+      className={`scroll-mt-20 border-t border-outline py-section ${TONE_CLASSES[tone]}`}
+    >
+      <div className={`mx-auto max-w-6xl px-gutter-xl ${layoutClassName}`}>
+        {children}
+      </div>
     </section>
   );
 }

@@ -5,29 +5,43 @@ import type { Visit } from "../types";
 /** Fotos anteriores que se conservan debajo mientras entra la nueva. */
 const KEPT_VISITS = 3;
 
-function addVisit(history: readonly Visit[], position: number): readonly Visit[] {
+function addVisit(
+  history: readonly Visit[],
+  position: number,
+): readonly Visit[] {
   const latest = history[history.length - 1];
   if (position === latest.position) return history;
-  return [...history, { serial: latest.serial + 1, position }].slice(-KEPT_VISITS);
+  return [...history, { serial: latest.serial + 1, position }].slice(
+    -KEPT_VISITS,
+  );
 }
 
 /* Elemento elegido de un escaparate con carrusel. */
 export function useCarouselSelection(total: number, initialIndex = 0) {
-  const [visits, setVisits] = useState<readonly Visit[]>(() => [{ serial: 0, position: initialIndex }]);
+  const [visits, setVisits] = useState<readonly Visit[]>(() => [
+    { serial: 0, position: initialIndex },
+  ]);
   const { position } = visits[visits.length - 1];
 
   const select = useCallback(
     (index: number) => {
       setVisits((history) => {
         const latest = history[history.length - 1];
-        const steps = calculateShortestSteps(toWrappedIndex(latest.position, total), index, total);
+        const steps = calculateShortestSteps(
+          toWrappedIndex(latest.position, total),
+          index,
+          total,
+        );
         return addVisit(history, latest.position + steps);
       });
     },
     [total],
   );
 
-  const moveBy = (steps: number) => setVisits((history) => addVisit(history, history[history.length - 1].position + steps));
+  const moveBy = (steps: number) =>
+    setVisits((history) =>
+      addVisit(history, history[history.length - 1].position + steps),
+    );
 
   return {
     visits,

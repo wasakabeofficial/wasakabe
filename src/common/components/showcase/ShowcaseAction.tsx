@@ -9,7 +9,12 @@ interface ShowcaseActionProperties {
 }
 
 /* Botón redondo y etiqueta que cierran el detalle de un escaparate. */
-export function ShowcaseAction({ label, symbol, address, accessibleLabel }: ShowcaseActionProperties) {
+export function ShowcaseAction({
+  label,
+  symbol,
+  address,
+  accessibleLabel,
+}: ShowcaseActionProperties) {
   const content = (
     <>
       <span className="grid size-12 place-items-center rounded-full bg-warm-light text-title-lg text-night transition-transform group-hover:scale-110">
@@ -21,7 +26,8 @@ export function ShowcaseAction({ label, symbol, address, accessibleLabel }: Show
     </>
   );
 
-  if (!address) return <p className="inline-flex items-center gap-gutter-md">{content}</p>;
+  if (!address)
+    return <p className="inline-flex items-center gap-gutter-md">{content}</p>;
 
   return (
     <a

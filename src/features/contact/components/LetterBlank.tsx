@@ -1,7 +1,10 @@
 import type { InputHTMLAttributes } from "react";
 
 /* Un espacio en blanco dentro de la carta. Los límites de largo son los mismos que valida la base. */
-export function LetterBlank({ className = "", ...attributes }: InputHTMLAttributes<HTMLInputElement>) {
+export function LetterBlank({
+  className = "",
+  ...attributes
+}: InputHTMLAttributes<HTMLInputElement>) {
   return (
     <input
       {...attributes}

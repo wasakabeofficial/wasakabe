@@ -1,7 +1,12 @@
 import { useEffect, type RefObject } from "react";
-import { createPlanetRenderer, type PlanetRenderer } from "../lib/planet-renderer";
+import {
+  createPlanetRenderer,
+  type PlanetRenderer,
+} from "../lib/planet-renderer";
 
-export function usePlanetAnimation(canvasReference: RefObject<HTMLCanvasElement | null>) {
+export function usePlanetAnimation(
+  canvasReference: RefObject<HTMLCanvasElement | null>,
+) {
   useEffect(() => {
     const canvas = canvasReference.current;
     if (!canvas) return;
@@ -13,13 +18,18 @@ export function usePlanetAnimation(canvasReference: RefObject<HTMLCanvasElement 
       return;
     }
 
-    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const prefersReducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
     let pendingFrame = 0;
     let isVisible = true;
 
     const drawFrame = (timestamp: number) => {
       renderer.draw(timestamp / 1000);
-      pendingFrame = prefersReducedMotion || !isVisible ? 0 : requestAnimationFrame(drawFrame);
+      pendingFrame =
+        prefersReducedMotion || !isVisible
+          ? 0
+          : requestAnimationFrame(drawFrame);
     };
     const scheduleFrame = () => {
       if (!pendingFrame) pendingFrame = requestAnimationFrame(drawFrame);

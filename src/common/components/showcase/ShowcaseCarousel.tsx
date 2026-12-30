@@ -14,8 +14,16 @@ interface ShowcaseCarouselProperties {
  * Carrusel sin fin: además de las visibles se dibujan tarjetas a los lados, para que al avanzar o retroceder
  * todas se deslicen juntas sin cruzarse ni aparecer de golpe.
  */
-export function ShowcaseCarousel({ slides, position, visibleCards, onSelect }: ShowcaseCarouselProperties) {
-  const cardPositions = Array.from(Array(visibleCards * 3 + 1).keys(), (step) => position - visibleCards + step);
+export function ShowcaseCarousel({
+  slides,
+  position,
+  visibleCards,
+  onSelect,
+}: ShowcaseCarouselProperties) {
+  const cardPositions = Array.from(
+    Array(visibleCards * 3 + 1).keys(),
+    (step) => position - visibleCards + step,
+  );
 
   return (
     <ul

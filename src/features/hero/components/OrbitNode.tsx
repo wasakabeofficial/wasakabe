@@ -10,11 +10,20 @@ interface OrbitNodeProperties {
   onRelease: () => void;
 }
 
-export function OrbitNode({ highlight, position, isActive, onActivate, onRelease }: OrbitNodeProperties) {
+export function OrbitNode({
+  highlight,
+  position,
+  isActive,
+  onActivate,
+  onRelease,
+}: OrbitNodeProperties) {
   return (
     <li
       className="pointer-events-auto absolute -translate-x-1/2 -translate-y-1/2"
-      style={{ left: `${position.horizontalPercent}%`, top: `${position.verticalPercent}%` }}
+      style={{
+        left: `${position.horizontalPercent}%`,
+        top: `${position.verticalPercent}%`,
+      }}
     >
       <a
         href={`#${highlight.anchor}`}

@@ -7,7 +7,10 @@ interface BrandMarkProperties {
   size?: BrandMarkSize;
 }
 
-const SIZE_CLASSES: Record<BrandMarkSize, { monogram: string; wordmark: string }> = {
+const SIZE_CLASSES: Record<
+  BrandMarkSize,
+  { monogram: string; wordmark: string }
+> = {
   regular: { monogram: "h-11", wordmark: "text-sm sm:text-base" },
   compact: { monogram: "h-9", wordmark: "text-sm" },
 };
@@ -24,7 +27,10 @@ export function BrandMark({ size = "regular" }: BrandMarkProperties) {
         >
           {COMPANY.name}
         </span>
-        <span aria-hidden="true" className="h-0.5 bg-linear-to-r from-accent-light via-accent-light/60 to-transparent" />
+        <span
+          aria-hidden="true"
+          className="h-0.5 bg-linear-to-r from-accent-light via-accent-light/60 to-transparent"
+        />
       </span>
     </span>
   );

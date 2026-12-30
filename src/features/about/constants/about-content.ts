@@ -25,12 +25,24 @@ export const CAPABILITY_GROUPS: readonly CapabilityGroup[] = [
     place: "top",
     capabilities: ["Software", "Web y móvil", "IA", "Nube", "Ciberseguridad"],
   },
-  { title: "Creatividad", slogan: "Que se note.", color: "#f4d9a0", place: "left", capabilities: ["Video", "Fotografía", "Diseño", "Dirección"] },
+  {
+    title: "Creatividad",
+    slogan: "Que se note.",
+    color: "#f4d9a0",
+    place: "left",
+    capabilities: ["Video", "Fotografía", "Diseño", "Dirección"],
+  },
   {
     title: "Negocio",
     slogan: "Que rinda.",
     color: "#7fe0c8",
     place: "right",
-    capabilities: ["Estrategia", "Procesos", "Finanzas", "Recursos humanos", "Legal"],
+    capabilities: [
+      "Estrategia",
+      "Procesos",
+      "Finanzas",
+      "Recursos humanos",
+      "Legal",
+    ],
   },
 ];

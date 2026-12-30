@@ -10,9 +10,12 @@ interface ArticleRow {
   link_url: string | null;
 }
 
-const ARTICLES_PATH = "blog_articles?select=slug,category,title,summary,image_url,link_url&is_published=eq.true&order=position.asc";
+const ARTICLES_PATH =
+  "blog_articles?select=slug,category,title,summary,image_url,link_url&is_published=eq.true&order=position.asc";
 
-export async function fetchPublishedArticles(signal: AbortSignal): Promise<Article[]> {
+export async function fetchPublishedArticles(
+  signal: AbortSignal,
+): Promise<Article[]> {
   const response = await requestSupabase(ARTICLES_PATH, { signal });
   const rows = (await response.json()) as ArticleRow[];
 

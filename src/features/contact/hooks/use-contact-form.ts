@@ -1,11 +1,15 @@
 import { useState, type SubmitEvent } from "react";
-import type { ContactMessage, ContactMessageSender } from "../types/contact-message";
+import type {
+  ContactMessage,
+  ContactMessageSender,
+} from "../types/contact-message";
 
 export type ContactFormStatus = "idle" | "sending" | "sent" | "failed";
 
 function readContactMessage(form: HTMLFormElement): ContactMessage {
   const formData = new FormData(form);
-  const readField = (fieldName: string) => String(formData.get(fieldName) ?? "").trim();
+  const readField = (fieldName: string) =>
+    String(formData.get(fieldName) ?? "").trim();
 
   return {
     senderName: readField("senderName"),
@@ -34,5 +38,9 @@ export function useContactForm(messageSender: ContactMessageSender) {
     }
   }
 
-  return { status, submitContactForm, startNewMessage: () => setStatus("idle") };
+  return {
+    status,
+    submitContactForm,
+    startNewMessage: () => setStatus("idle"),
+  };
 }

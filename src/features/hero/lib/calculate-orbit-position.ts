@@ -5,7 +5,11 @@ export interface OrbitPosition {
 }
 
 /** Reparte los elementos en partes iguales alrededor del centro, empezando arriba. */
-export function calculateOrbitPosition(index: number, total: number, radiusPercent: number): OrbitPosition {
+export function calculateOrbitPosition(
+  index: number,
+  total: number,
+  radiusPercent: number,
+): OrbitPosition {
   const angleRadians = (index / total) * 2 * Math.PI - Math.PI / 2;
   const verticalOffset = Math.sin(angleRadians);
   return {

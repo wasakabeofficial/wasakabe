@@ -338,3 +338,19 @@ El formulario de Contacto usaba `FormEvent`, marcado como obsoleto en los tipos 
 `npm run lint` ahora falla si el código usa un tipo o API marcado como `@deprecated` (regla `@typescript-eslint/no-deprecated`, que lee los tipos del proyecto).
 
 2026-12-30 16:34 - Claude, a petición de Alan
+
+---
+
+## Sitio solo en español
+
+Se quitó del menú el botón ES/EN, que solo cambiaba su etiqueta: por ahora no hay textos en inglés.
+
+2026-12-30 16:38 - Claude, a petición de Alan
+
+---
+
+## Prettier
+
+Instalado como dependencia de desarrollo; `npm run prettier` formatea (y reescribe) todo el proyecto. Se aplicó a todo el proyecto con su configuración por defecto (sin archivo propio); lint y build siguen pasando.
+
+2026-12-30 16:38 - Claude, a petición de Alan

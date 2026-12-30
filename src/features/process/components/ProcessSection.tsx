@@ -16,11 +16,18 @@ const STEP_COLORS = PROCESS_STEPS.map((step) => step.color);
 
 export function ProcessSection() {
   return (
-    <SectionContainer anchor={SECTION_ANCHORS.process} tone="grid" layoutClassName="flex flex-col gap-16">
+    <SectionContainer
+      anchor={SECTION_ANCHORS.process}
+      tone="grid"
+      layoutClassName="flex flex-col gap-16"
+    >
       <DisplayHeading {...PROCESS_CONTENT} />
       <div className="relative isolate [view-timeline:--process_block]">
         {/* Resplandor en el destino. */}
-        <div aria-hidden="true" className="pointer-events-none absolute -top-40 -right-8 -z-10 size-112 rounded-full bg-radial from-warm-light/14 to-transparent to-70%" />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-40 -right-8 -z-10 size-112 rounded-full bg-radial from-warm-light/14 to-transparent to-70%"
+        />
         <FlightPath colors={STEP_COLORS} />
         <ol className="relative flex flex-col gap-8 lg:grid lg:grid-cols-4 lg:items-start lg:gap-0">
           {PROCESS_STEPS.map((step, index) => (

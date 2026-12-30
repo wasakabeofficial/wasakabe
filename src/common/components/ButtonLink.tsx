@@ -7,12 +7,21 @@ interface ButtonLinkProperties {
   className?: string;
 }
 
-const VARIANT_CLASSES: Record<NonNullable<ButtonLinkProperties["variant"]>, string> = {
+const VARIANT_CLASSES: Record<
+  NonNullable<ButtonLinkProperties["variant"]>,
+  string
+> = {
   primary: "bg-accent-light text-on-accent-light hover:bg-on-brand",
-  secondary: "border border-on-brand/25 bg-night/60 text-on-brand hover:border-accent-light hover:text-accent-light",
+  secondary:
+    "border border-on-brand/25 bg-night/60 text-on-brand hover:border-accent-light hover:text-accent-light",
 };
 
-export function ButtonLink({ destination, children, variant = "primary", className = "inline-flex py-3.5" }: ButtonLinkProperties) {
+export function ButtonLink({
+  destination,
+  children,
+  variant = "primary",
+  className = "inline-flex py-3.5",
+}: ButtonLinkProperties) {
   return (
     <a
       href={destination}

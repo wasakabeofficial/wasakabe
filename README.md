@@ -31,7 +31,6 @@ Reglas:
 ## Pendiente antes de publicar
 
 - Páginas de términos y aviso de privacidad (los enlaces del pie aún no llevan a nada).
-- El botón ES/EN solo cambia la etiqueta.
 - Los artículos del blog no existen todavía.
 - El formulario abre el correo del visitante; para enviarlo desde un servidor, crear otra implementación de `ContactMessageSender`.
 

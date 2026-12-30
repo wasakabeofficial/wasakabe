@@ -13,7 +13,9 @@ export const TERMS_OF_USE: LegalDocument = {
   sections: [
     {
       heading: "Identificación",
-      paragraphs: [`${brand}, cuyo titular es ${holder}, con domicilio en ${address}, opera el sitio ${website}. Contacto: ${email}.`],
+      paragraphs: [
+        `${brand}, cuyo titular es ${holder}, con domicilio en ${address}, opera el sitio ${website}. Contacto: ${email}.`,
+      ],
     },
     {
       heading: "Definiciones",
@@ -26,7 +28,9 @@ export const TERMS_OF_USE: LegalDocument = {
     },
     {
       heading: "Capacidad y representación",
-      paragraphs: ["Para enviarnos una solicitud debe ser mayor de edad. Si actúa en nombre de una empresa u organización, declara tener facultades para hacerlo."],
+      paragraphs: [
+        "Para enviarnos una solicitud debe ser mayor de edad. Si actúa en nombre de una empresa u organización, declara tener facultades para hacerlo.",
+      ],
     },
     {
       heading: "Objeto del sitio",
@@ -62,7 +66,9 @@ export const TERMS_OF_USE: LegalDocument = {
         "Enviar información falsa u ofensiva, publicidad no solicitada o datos de terceros sin su permiso.",
         "Suplantar a una persona u organización.",
       ],
-      closing: ["Podremos bloquear el acceso y denunciar ante las autoridades las conductas que lo ameriten."],
+      closing: [
+        "Podremos bloquear el acceso y denunciar ante las autoridades las conductas que lo ameriten.",
+      ],
     },
     {
       heading: "Información que usted nos envía",
@@ -82,7 +88,9 @@ export const TERMS_OF_USE: LegalDocument = {
     },
     {
       heading: "Confidencialidad con clientes",
-      paragraphs: ["La confidencialidad de quienes contratan nuestros servicios está por encima de nuestra promoción:"],
+      paragraphs: [
+        "La confidencialidad de quienes contratan nuestros servicios está por encima de nuestra promoción:",
+      ],
       items: [
         "No publicamos el nombre, la marca, capturas ni datos que identifiquen a un cliente o su proyecto sin su autorización expresa y por escrito.",
         "La información técnica, de infraestructura o de negocio a la que accedamos al prestar un servicio no se comparte ni se divulga sin consentimiento, salvo requerimiento legal.",
@@ -116,7 +124,9 @@ export const TERMS_OF_USE: LegalDocument = {
     },
     {
       heading: "Indemnidad",
-      paragraphs: [`Usted sacará en paz y a salvo a ${brand} de las reclamaciones, daños y gastos razonables que se originen por su incumplimiento de estos Términos o por vulnerar derechos de terceros.`],
+      paragraphs: [
+        `Usted sacará en paz y a salvo a ${brand} de las reclamaciones, daños y gastos razonables que se originen por su incumplimiento de estos Términos o por vulnerar derechos de terceros.`,
+      ],
     },
     {
       heading: "Caso fortuito y fuerza mayor",
@@ -126,16 +136,25 @@ export const TERMS_OF_USE: LegalDocument = {
     },
     {
       heading: "Datos personales",
-      paragraphs: ["El tratamiento de sus datos personales se describe en nuestro aviso."],
-      link: { label: "Leer el Aviso de Privacidad", address: PRIVACY_NOTICE.path },
+      paragraphs: [
+        "El tratamiento de sus datos personales se describe en nuestro aviso.",
+      ],
+      link: {
+        label: "Leer el Aviso de Privacidad",
+        address: PRIVACY_NOTICE.path,
+      },
     },
     {
       heading: "Comunicaciones electrónicas",
-      paragraphs: ["Usted acepta que el correo electrónico es un medio válido para comunicarnos sobre su solicitud."],
+      paragraphs: [
+        "Usted acepta que el correo electrónico es un medio válido para comunicarnos sobre su solicitud.",
+      ],
     },
     {
       heading: "Cambios",
-      paragraphs: ["Podemos actualizar estos Términos. La versión vigente es la publicada en esta página, con su fecha de actualización. Los cambios no modifican contratos ya firmados."],
+      paragraphs: [
+        "Podemos actualizar estos Términos. La versión vigente es la publicada en esta página, con su fecha de actualización. Los cambios no modifican contratos ya firmados.",
+      ],
     },
     {
       heading: "Disposiciones generales",

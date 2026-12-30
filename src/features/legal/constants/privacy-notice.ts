@@ -36,7 +36,9 @@ export const PRIVACY_NOTICE: LegalDocument = {
         "La constancia de su aceptación: la versión de este aviso y de los Términos, y la fecha y hora en que envió el formulario.",
         "Datos técnicos de la conexión, como la dirección IP y el tipo de navegador, que registran los proveedores que hacen funcionar el sitio.",
       ],
-      closing: ["No solicitamos datos personales sensibles y le pedimos no incluirlos en sus mensajes. Si un servicio llegara a requerirlos, antes le pediremos su consentimiento expreso y por escrito."],
+      closing: [
+        "No solicitamos datos personales sensibles y le pedimos no incluirlos en sus mensajes. Si un servicio llegara a requerirlos, antes le pediremos su consentimiento expreso y por escrito.",
+      ],
     },
     {
       heading: "Finalidades necesarias",
@@ -50,13 +52,22 @@ export const PRIVACY_NOTICE: LegalDocument = {
         "Conservar constancia de su consentimiento y de la aceptación de los Términos.",
         "Reconocer, ejercer o defender derechos.",
       ],
-      closing: ["No tomamos decisiones automatizadas que le produzcan efectos jurídicos."],
+      closing: [
+        "No tomamos decisiones automatizadas que le produzcan efectos jurídicos.",
+      ],
     },
     {
       heading: "Finalidades secundarias",
-      paragraphs: ["De forma adicional, y salvo que usted se oponga, podremos usar sus datos de contacto para:"],
-      items: ["Enviarle información sobre nuestros servicios, novedades, contenidos o eventos.", "Aplicar encuestas de satisfacción y hacer análisis internos para mejorar."],
-      closing: [`Estas finalidades no son necesarias para atenderle. Puede negarse desde ahora o en cualquier momento escribiendo a ${email}; su negativa no afectará los servicios que solicite. Cada comunicación comercial le permitirá pedir su baja.`],
+      paragraphs: [
+        "De forma adicional, y salvo que usted se oponga, podremos usar sus datos de contacto para:",
+      ],
+      items: [
+        "Enviarle información sobre nuestros servicios, novedades, contenidos o eventos.",
+        "Aplicar encuestas de satisfacción y hacer análisis internos para mejorar.",
+      ],
+      closing: [
+        `Estas finalidades no son necesarias para atenderle. Puede negarse desde ahora o en cualquier momento escribiendo a ${email}; su negativa no afectará los servicios que solicite. Cada comunicación comercial le permitirá pedir su baja.`,
+      ],
     },
     {
       heading: "Consentimiento",
@@ -66,7 +77,9 @@ export const PRIVACY_NOTICE: LegalDocument = {
     },
     {
       heading: "Veracidad y datos de terceros",
-      paragraphs: ["Usted declara que los datos que nos entrega son verdaderos. Si nos comparte datos de otras personas, declara contar con su autorización y haberles dado a conocer este aviso."],
+      paragraphs: [
+        "Usted declara que los datos que nos entrega son verdaderos. Si nos comparte datos de otras personas, declara contar con su autorización y haberles dado a conocer este aviso.",
+      ],
     },
     {
       heading: "Datos que tratamos por cuenta de nuestros clientes",
@@ -76,14 +89,18 @@ export const PRIVACY_NOTICE: LegalDocument = {
     },
     {
       heading: "Proveedores que nos apoyan",
-      paragraphs: ["Compartimos datos, solo en lo necesario, con proveedores que los tratan por nuestra cuenta:"],
+      paragraphs: [
+        "Compartimos datos, solo en lo necesario, con proveedores que los tratan por nuestra cuenta:",
+      ],
       items: [
         "Supabase: base de datos donde se guardan los mensajes del formulario.",
         "Vercel: alojamiento y entrega del sitio.",
         "Google: correo electrónico con el que atendemos solicitudes.",
         "En su caso, proveedores de almacenamiento, facturación, contabilidad, pagos y otras herramientas necesarias para prestar los servicios.",
       ],
-      closing: ["Además, su navegador descarga las tipografías del sitio desde Google Fonts, por lo que Google recibe su dirección IP y datos técnicos conforme a su propia política de privacidad. Algunos de estos proveedores operan fuera de México."],
+      closing: [
+        "Además, su navegador descarga las tipografías del sitio desde Google Fonts, por lo que Google recibe su dirección IP y datos técnicos conforme a su propia política de privacidad. Algunos de estos proveedores operan fuera de México.",
+      ],
     },
     {
       heading: "Transferencias",
@@ -94,7 +111,9 @@ export const PRIVACY_NOTICE: LegalDocument = {
     },
     {
       heading: "Sus derechos ARCO",
-      paragraphs: [`Usted o su representante pueden solicitar en cualquier momento el acceso, la rectificación, la cancelación o la oposición respecto de sus datos, escribiendo a ${email} con:`],
+      paragraphs: [
+        `Usted o su representante pueden solicitar en cualquier momento el acceso, la rectificación, la cancelación o la oposición respecto de sus datos, escribiendo a ${email} con:`,
+      ],
       items: [
         "Su nombre y un domicilio u otro medio para recibir la respuesta.",
         "Los documentos que acrediten su identidad y, en su caso, la identidad y representación de quien actúe por usted.",
@@ -110,7 +129,9 @@ export const PRIVACY_NOTICE: LegalDocument = {
     },
     {
       heading: "Cuándo una solicitud puede no proceder",
-      paragraphs: ["Conforme a la Ley, podremos negar total o parcialmente una solicitud, explicando el motivo, cuando:"],
+      paragraphs: [
+        "Conforme a la Ley, podremos negar total o parcialmente una solicitud, explicando el motivo, cuando:",
+      ],
       items: [
         "No se acredite la identidad o la representación.",
         "Los datos no estén en nuestra posesión.",
@@ -118,11 +139,15 @@ export const PRIVACY_NOTICE: LegalDocument = {
         "Exista un impedimento legal o una resolución de autoridad.",
         "La rectificación, cancelación u oposición ya se haya realizado.",
       ],
-      closing: ["La cancelación implica primero un periodo de bloqueo y después la supresión. No procede mientras debamos conservar los datos, por ejemplo, para cumplir un contrato o una obligación legal."],
+      closing: [
+        "La cancelación implica primero un periodo de bloqueo y después la supresión. No procede mientras debamos conservar los datos, por ejemplo, para cumplir un contrato o una obligación legal.",
+      ],
     },
     {
       heading: "Limitar el uso o revocar el consentimiento",
-      paragraphs: [`Escriba a ${email} indicando qué uso desea limitar o que revoca su consentimiento; le confirmaremos por el mismo medio. La revocación no alcanza los tratamientos que debamos mantener por ley o por un contrato vigente.`],
+      paragraphs: [
+        `Escriba a ${email} indicando qué uso desea limitar o que revoca su consentimiento; le confirmaremos por el mismo medio. La revocación no alcanza los tratamientos que debamos mantener por ley o por un contrato vigente.`,
+      ],
     },
     {
       heading: "Conservación",
@@ -139,15 +164,21 @@ export const PRIVACY_NOTICE: LegalDocument = {
     },
     {
       heading: "Cookies y tecnologías de rastreo",
-      paragraphs: ["Este sitio no instala cookies ni usa herramientas de analítica o publicidad. Si llegáramos a utilizarlas, actualizaremos este aviso y le pediremos su consentimiento cuando corresponda."],
+      paragraphs: [
+        "Este sitio no instala cookies ni usa herramientas de analítica o publicidad. Si llegáramos a utilizarlas, actualizaremos este aviso y le pediremos su consentimiento cuando corresponda.",
+      ],
     },
     {
       heading: "Menores de edad",
-      paragraphs: ["Nuestros servicios y el formulario se dirigen a personas mayores de edad. Si detectamos datos de un menor enviados sin autorización de quien ejerza la patria potestad o la tutela, los eliminaremos."],
+      paragraphs: [
+        "Nuestros servicios y el formulario se dirigen a personas mayores de edad. Si detectamos datos de un menor enviados sin autorización de quien ejerza la patria potestad o la tutela, los eliminaremos.",
+      ],
     },
     {
       heading: "Sitios y redes de terceros",
-      paragraphs: ["El sitio enlaza a redes y plataformas de terceros. Los datos que comparta en ellas se rigen por sus propios avisos de privacidad."],
+      paragraphs: [
+        "El sitio enlaza a redes y plataformas de terceros. Los datos que comparta en ellas se rigen por sus propios avisos de privacidad.",
+      ],
     },
     {
       heading: "Autoridad",
@@ -157,7 +188,9 @@ export const PRIVACY_NOTICE: LegalDocument = {
     },
     {
       heading: "Cambios a este aviso",
-      paragraphs: ["Publicaremos cualquier cambio en esta misma página, con su fecha de actualización. Si agregamos finalidades que requieran consentimiento, se lo pediremos de nuevo."],
+      paragraphs: [
+        "Publicaremos cualquier cambio en esta misma página, con su fecha de actualización. Si agregamos finalidades que requieran consentimiento, se lo pediremos de nuevo.",
+      ],
     },
   ],
 };

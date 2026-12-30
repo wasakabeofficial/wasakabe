@@ -3,10 +3,22 @@ import { BrandMonogram } from "../../../common/components";
 import type { CapabilityGroup } from "../constants/about-content";
 
 /* Posición final de cada círculo y de su nombre, y el punto del que parte antes de juntarse. */
-const PLACE_CLASSES: Record<CapabilityGroup["place"], { circle: string; label: string }> = {
-  top: { circle: "top-[2%] left-[19%] [--start-x:0px] [--start-y:-24%]", label: "top-[22%] left-1/2" },
-  left: { circle: "top-[34%] left-[1%] [--start-x:-24%] [--start-y:18%]", label: "top-[66%] left-[33%]" },
-  right: { circle: "top-[34%] left-[37%] [--start-x:24%] [--start-y:18%]", label: "top-[66%] left-[67%]" },
+const PLACE_CLASSES: Record<
+  CapabilityGroup["place"],
+  { circle: string; label: string }
+> = {
+  top: {
+    circle: "top-[2%] left-[19%] [--start-x:0px] [--start-y:-24%]",
+    label: "top-[22%] left-1/2",
+  },
+  left: {
+    circle: "top-[34%] left-[1%] [--start-x:-24%] [--start-y:18%]",
+    label: "top-[66%] left-[33%]",
+  },
+  right: {
+    circle: "top-[34%] left-[37%] [--start-x:24%] [--start-y:18%]",
+    label: "top-[66%] left-[67%]",
+  },
 };
 
 const CIRCLE_CLASSES = [
@@ -31,9 +43,16 @@ interface CapabilityDiagramProperties {
 }
 
 /* Tres círculos que se juntan al bajar la página: donde se cruzan está la marca. */
-export function CapabilityDiagram({ groups, highlightedTitle, onHighlight }: CapabilityDiagramProperties) {
+export function CapabilityDiagram({
+  groups,
+  highlightedTitle,
+  onHighlight,
+}: CapabilityDiagramProperties) {
   return (
-    <div aria-hidden="true" className="relative mx-auto aspect-square w-full max-w-120 [view-timeline:--about-diagram_block]">
+    <div
+      aria-hidden="true"
+      className="relative mx-auto aspect-square w-full max-w-120 [view-timeline:--about-diagram_block]"
+    >
       {groups.map((group) => (
         <div
           key={group.title}

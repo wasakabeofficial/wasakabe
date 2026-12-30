@@ -6,7 +6,10 @@ interface NavigationLinkListProperties {
   onNavigate?: () => void;
 }
 
-export function NavigationLinkList({ className, onNavigate }: NavigationLinkListProperties) {
+export function NavigationLinkList({
+  className,
+  onNavigate,
+}: NavigationLinkListProperties) {
   return (
     <ul className={className}>
       {NAVIGATION_LINKS.map((link) => (

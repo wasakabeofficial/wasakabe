@@ -5,7 +5,10 @@ interface ShowcaseDetailProperties {
   children: ReactNode;
 }
 
-export function ShowcaseDetail({ isActive, children }: ShowcaseDetailProperties) {
+export function ShowcaseDetail({
+  isActive,
+  children,
+}: ShowcaseDetailProperties) {
   return (
     /* El detalle que sale se desvanece rápido y el nuevo entra después, para que los textos no se encimen. */
     <div

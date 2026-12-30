@@ -1,5 +1,9 @@
 import { useId } from "react";
-import { MONOGRAM_FACETS, MONOGRAM_VIEW_BOX, type FacetTone } from "../constants/brand-monogram";
+import {
+  MONOGRAM_FACETS,
+  MONOGRAM_VIEW_BOX,
+  type FacetTone,
+} from "../constants/brand-monogram";
 
 const TONE_STOPS: Record<FacetTone, readonly string[]> = {
   steel: ["#ffffff", "#b9c7d2", "#8397a7", "#e4edf3", "#94a8b8"],
@@ -21,9 +25,20 @@ export function BrandMonogram({ className }: BrandMonogramProperties) {
     <svg aria-hidden="true" viewBox={MONOGRAM_VIEW_BOX} className={className}>
       <defs>
         {Object.entries(TONE_STOPS).map(([tone, colors]) => (
-          <linearGradient key={tone} id={`${gradientPrefix}-${tone}`} x1="0" y1="0" x2="0.65" y2="1">
+          <linearGradient
+            key={tone}
+            id={`${gradientPrefix}-${tone}`}
+            x1="0"
+            y1="0"
+            x2="0.65"
+            y2="1"
+          >
             {colors.map((color, position) => (
-              <stop key={color} offset={position / (colors.length - 1)} stopColor={color} />
+              <stop
+                key={color}
+                offset={position / (colors.length - 1)}
+                stopColor={color}
+              />
             ))}
           </linearGradient>
         ))}

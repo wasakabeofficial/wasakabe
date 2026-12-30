@@ -21,7 +21,10 @@ export function HeroSection({ highlights }: HeroSectionProperties) {
         <ServiceOrbit highlights={highlights} />
       </div>
       {/* Apaga estrellas y órbitas antes del borde para que la siguiente sección continúe sin corte. */}
-      <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-linear-to-t from-brand to-transparent" />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-linear-to-t from-brand to-transparent"
+      />
     </section>
   );
 }

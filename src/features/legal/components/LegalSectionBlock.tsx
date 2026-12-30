@@ -5,7 +5,10 @@ interface LegalSectionBlockProperties {
   section: LegalSection;
 }
 
-export function LegalSectionBlock({ position, section }: LegalSectionBlockProperties) {
+export function LegalSectionBlock({
+  position,
+  section,
+}: LegalSectionBlockProperties) {
   const { heading, paragraphs, items, closing, link } = section;
 
   return (
@@ -13,7 +16,9 @@ export function LegalSectionBlock({ position, section }: LegalSectionBlockProper
       <h2 className="font-headline text-title-md font-semibold text-on-surface">
         {position}. {heading}
       </h2>
-      {paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+      {paragraphs?.map((paragraph) => (
+        <p key={paragraph}>{paragraph}</p>
+      ))}
       {items && (
         <ul className="flex list-disc flex-col gap-gutter-sm pl-5 marker:text-accent-light">
           {items.map((item) => (
@@ -21,9 +26,14 @@ export function LegalSectionBlock({ position, section }: LegalSectionBlockProper
           ))}
         </ul>
       )}
-      {closing?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+      {closing?.map((paragraph) => (
+        <p key={paragraph}>{paragraph}</p>
+      ))}
       {link && (
-        <a href={link.address} className="self-start text-accent-light underline underline-offset-4">
+        <a
+          href={link.address}
+          className="self-start text-accent-light underline underline-offset-4"
+        >
           {link.label}
         </a>
       )}

@@ -7,13 +7,22 @@ interface SentNoticeProperties {
 }
 
 /* Cubre la carta cuando ya salió: el avión de papel cruza y queda el acuse. */
-export function SentNotice({ message, restartLabel, onRestart }: SentNoticeProperties) {
+export function SentNotice({
+  message,
+  restartLabel,
+  onRestart,
+}: SentNoticeProperties) {
   return (
     <div className="absolute inset-0 flex flex-col items-center justify-center gap-gutter-lg bg-paper px-gutter-xl text-center">
-      <span aria-hidden="true" className="animate-plane-flight text-brand motion-reduce:animate-none">
+      <span
+        aria-hidden="true"
+        className="animate-plane-flight text-brand motion-reduce:animate-none"
+      >
         <MaterialSymbol name="send" className="text-[5rem]!" />
       </span>
-      <p className="max-w-md font-condensed text-3xl leading-snug font-semibold text-balance">{message}</p>
+      <p className="max-w-md font-condensed text-3xl leading-snug font-semibold text-balance">
+        {message}
+      </p>
       <button
         type="button"
         onClick={onRestart}
