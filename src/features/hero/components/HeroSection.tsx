@@ -3,7 +3,6 @@ import type { HeroHighlight } from "../types/hero-highlight";
 import { HeroMessage } from "./HeroMessage";
 import { ServiceOrbit } from "./ServiceOrbit";
 import { SpaceBackground } from "./SpaceBackground";
-import "./hero.css";
 
 interface HeroSectionProperties {
   highlights: readonly HeroHighlight[];

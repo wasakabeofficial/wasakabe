@@ -13,7 +13,7 @@ export function ChannelCard({ name, symbol, description, address }: ChannelCardP
       href={address}
       target="_blank"
       rel="noreferrer"
-      className="card-shadow flex h-full items-center justify-between gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg transition-colors hover:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      className="shadow-card hover:shadow-card-hover flex h-full items-center justify-between gap-gutter-md rounded-lg border border-outline bg-surface-card p-gutter-lg transition-colors hover:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
     >
       <span className="flex items-center gap-gutter-md">
         <span className="inline-flex size-11 shrink-0 items-center justify-center rounded-md bg-primary-tint text-primary-deep">

@@ -19,7 +19,7 @@ export function StarField({ seed, quantity }: StarFieldProperties) {
           cy={`${star.verticalPercent}%`}
           r={star.radius}
           opacity={star.opacity}
-          className={star.isTwinkling ? "star-twinkle" : undefined}
+          className={star.isTwinkling ? "animate-star-twinkle motion-reduce:animate-none" : undefined}
           style={{ animationDelay: `${star.delaySeconds}s` }}
         />
       ))}

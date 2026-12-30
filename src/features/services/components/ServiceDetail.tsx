@@ -10,7 +10,12 @@ interface ServiceDetailProperties {
 
 export function ServiceDetail({ service, isActive }: ServiceDetailProperties) {
   return (
-    <div className="showcase-detail flex flex-col items-start gap-gutter-lg [grid-area:1/1]" data-active={isActive} inert={!isActive}>
+    /* El detalle que sale se desvanece rápido y el nuevo entra después, para que los textos no se encimen. */
+    <div
+      className="flex translate-y-4 flex-col items-start gap-gutter-lg opacity-0 transition-[opacity,translate] duration-300 [grid-area:1/1] data-[active=true]:translate-y-0 data-[active=true]:opacity-100 data-[active=true]:delay-250 data-[active=true]:duration-700 data-[active=true]:ease-[cubic-bezier(0.2,0,0,1)] motion-reduce:transition-none"
+      data-active={isActive}
+      inert={!isActive}
+    >
       <h3 className="font-condensed text-[clamp(2.5rem,4.4vw,4.75rem)] leading-[1.04] font-semibold text-balance text-on-brand uppercase">
         {service.title}
       </h3>

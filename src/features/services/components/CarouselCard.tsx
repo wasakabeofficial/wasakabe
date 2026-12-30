@@ -12,15 +12,20 @@ interface CarouselCardProperties {
 
 export function CarouselCard({ service, number, offset, isVisible, onSelect }: CarouselCardProperties) {
   return (
-    <li className="showcase-card absolute top-0 left-0" style={{ "--offset": offset } as CSSProperties} data-visible={isVisible} inert={!isVisible}>
+    <li
+      className="absolute top-0 left-0 h-(--card-height) w-(--card-width) translate-x-[calc(var(--offset)*(var(--card-width)+var(--card-gap)))] opacity-0 transition-[translate,opacity] duration-850 ease-[cubic-bezier(0.65,0,0.35,1)] data-[visible=true]:opacity-100 motion-reduce:transition-none"
+      style={{ "--offset": offset } as CSSProperties}
+      data-visible={isVisible}
+      inert={!isVisible}
+    >
       <button
         type="button"
         onClick={onSelect}
         aria-label={`Ver ${service.title}`}
-        className="relative flex size-full cursor-pointer flex-col justify-end overflow-hidden rounded-xl border border-on-brand/20 text-left transition-colors duration-300 hover:border-warm-light/70 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-accent-light"
+        className="group relative flex size-full cursor-pointer flex-col justify-end overflow-hidden rounded-xl border border-on-brand/20 text-left transition-colors duration-300 hover:border-warm-light/70 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-accent-light"
       >
-        <img src={service.image} alt="" fetchPriority="low" decoding="async" className="showcase-card-photo absolute inset-0 size-full object-cover" />
-        <span aria-hidden="true" className="showcase-card-shade absolute inset-0" />
+        <img src={service.image} alt="" fetchPriority="low" decoding="async" className="absolute inset-0 size-full object-cover transition-transform duration-600 group-hover:scale-107 motion-reduce:transition-none" />
+        <span aria-hidden="true" className="absolute inset-0 bg-linear-to-t from-night/94 via-night/30 via-55% to-transparent" />
         <span className="relative flex flex-col gap-gutter-xs p-3 xl:p-gutter-md">
           <span aria-hidden="true" className="h-px w-6 bg-on-brand" />
           <span className="font-label text-label-sm text-on-dark">{String(number).padStart(2, "0")}</span>

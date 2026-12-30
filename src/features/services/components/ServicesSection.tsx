@@ -7,9 +7,17 @@ import { CarouselControls } from "./CarouselControls";
 import { ServiceCarousel } from "./ServiceCarousel";
 import { ServiceDetailStack } from "./ServiceDetailStack";
 import { ShowcaseBackground } from "./ShowcaseBackground";
-import "./showcase.css";
 
 const SERVICE_ANCHORS = SERVICES.map((service) => buildServiceAnchor(service.identifier));
+
+/* Medidas de las tarjetas del carrusel según el ancho de pantalla. */
+const CARD_SIZE_CLASSES = [
+  "[--card-width:9rem] [--card-height:15rem] [--card-gap:0.75rem]",
+  "sm:[--card-width:11rem] sm:[--card-height:18rem] sm:[--card-gap:1.25rem]",
+  "lg:[--card-width:9rem] lg:[--card-gap:1rem]",
+  "xl:[--card-width:12rem] xl:[--card-height:20rem] xl:[--card-gap:1.25rem]",
+  "min-[100rem]:[--card-width:15rem] min-[100rem]:[--card-height:24rem]",
+].join(" ");
 
 export function ServicesSection() {
   const { visits, position, activeIndex, select, showNext, showPrevious } = useServiceSelection(SERVICE_ANCHORS, SECTION_ANCHORS.services);
@@ -24,7 +32,7 @@ export function ServicesSection() {
   return (
     <section
       id={SECTION_ANCHORS.services}
-      className="service-showcase relative isolate -mt-16 flex min-h-[max(40rem,calc(100svh-5rem))] scroll-mt-20 items-center overflow-hidden"
+      className={`relative isolate -mt-16 flex min-h-[max(40rem,calc(100svh-5rem))] scroll-mt-20 items-center overflow-hidden ${CARD_SIZE_CLASSES}`}
     >
       {/* Destinos de la órbita de la portada: llevan a la sección y eligen el servicio. */}
       {SERVICE_ANCHORS.map((anchor) => (

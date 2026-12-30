@@ -17,7 +17,7 @@ export function ServiceCarousel({ services, position, onSelect }: ServiceCarouse
   const cardPositions = Array.from(Array(VISIBLE_CARDS * 3 + 1).keys(), (step) => position - VISIBLE_CARDS + step);
 
   return (
-    <ul className="showcase-track relative overflow-hidden">
+    <ul className="relative h-(--card-height) w-[calc(3*var(--card-width)+2*var(--card-gap))] max-w-full overflow-hidden">
       {cardPositions.map((cardPosition) => {
         const serviceIndex = toServiceIndex(cardPosition, services.length);
         const offset = cardPosition - position - 1;

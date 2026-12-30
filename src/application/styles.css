@@ -1,7 +1,6 @@
 @import "tailwindcss";
-@import "../common/styles/space.css";
 
-/* Tokens tomados de la configuración del diseño de Stitch. */
+/* Solo el tema de Tailwind: los estilos van como clases en cada componente. Tokens tomados del diseño de Stitch. */
 @theme {
   --color-brand: #112838;
   --color-on-brand: #ffffff;
@@ -84,52 +83,125 @@
   --text-label-sm--line-height: 16px;
   --text-label-sm--letter-spacing: 1px;
   --text-label-sm--font-weight: 500;
-}
 
-html {
-  color-scheme: dark;
-  scroll-behavior: smooth;
-}
+  --shadow-card: 0 10px 30px rgb(8 22 34 / 0.35);
+  --shadow-card-hover: 0 16px 40px rgb(8 22 34 / 0.55);
 
-body {
-  background-color: var(--color-surface);
-  color: var(--color-on-surface);
-  font-family: var(--font-body);
-  -webkit-font-smoothing: antialiased;
-}
-
-::selection {
-  background-color: var(--color-primary-tint);
-  color: var(--color-on-surface);
-}
-
-.material-symbols-outlined {
-  display: inline-block;
-  width: 1em;
-  height: 1em;
-  line-height: 1 !important;
-  overflow: hidden;
-  white-space: nowrap;
-  vertical-align: middle;
-}
-
-.bg-grid-44 {
-  background-image:
+  --background-image-grid:
     linear-gradient(to right, rgb(124 196 232 / 0.055) 1px, transparent 1px),
     linear-gradient(to bottom, rgb(124 196 232 / 0.055) 1px, transparent 1px);
-  background-size: 44px 44px;
+  --background-image-nebula:
+    radial-gradient(ellipse 45% 65% at 74% 46%, rgb(29 67 92 / 0.9), transparent 70%),
+    radial-gradient(ellipse 35% 35% at 94% 12%, rgb(124 196 232 / 0.18), transparent 70%),
+    radial-gradient(ellipse 45% 35% at 50% 92%, rgb(124 196 232 / 0.12), transparent 70%),
+    radial-gradient(ellipse 35% 45% at 6% 18%, rgb(40 80 105 / 0.5), transparent 70%),
+    radial-gradient(ellipse 22% 28% at 92% 82%, rgb(244 217 160 / 0.09), transparent 70%);
+  --background-image-galaxy-band: linear-gradient(
+    180deg,
+    transparent 40%,
+    rgb(124 196 232 / 0.07) 48%,
+    rgb(201 218 230 / 0.1) 50%,
+    rgb(124 196 232 / 0.05) 53%,
+    transparent 62%
+  );
+  --background-image-lens-flare: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgb(124 196 232 / 0.25) 22%,
+    rgb(124 196 232 / 0.85) 45%,
+    rgb(244 217 160 / 0.95) 50%,
+    rgb(124 196 232 / 0.85) 55%,
+    rgb(124 196 232 / 0.25) 78%,
+    transparent 100%
+  );
+
+  --animate-star-twinkle: star-twinkle 4s ease-in-out infinite;
+  --animate-orbit-ring: orbit-ring-turn 3s linear infinite;
+  --animate-orbit-flow: orbit-line-flow 1s linear infinite;
+  /* Los satélites giran alrededor del centro de un viewBox de 100 x 100. */
+  --animate-satellite: satellite-turn 48s linear infinite;
+  --animate-satellite-reverse: satellite-turn 80s linear infinite reverse;
+  --animate-earth: earth-slide-in 1.1s cubic-bezier(0.2, 0, 0, 1) both, earth-float 9s ease-in-out 1.1s infinite;
+  --animate-showcase-photo: showcase-photo-in 1.1s ease-in-out both, showcase-zoom 9s cubic-bezier(0.2, 0, 0.2, 1) both;
+  --animate-about-merge: about-merge linear both;
+  --animate-about-core: about-core-in linear both;
+  --animate-about-draw: about-draw linear both;
+
+  @keyframes star-twinkle {
+    50% {
+      opacity: 0.12;
+    }
+  }
+
+  @keyframes orbit-ring-turn {
+    to {
+      stroke-dashoffset: -36;
+    }
+  }
+
+  @keyframes orbit-line-flow {
+    to {
+      stroke-dashoffset: -28;
+    }
+  }
+
+  @keyframes satellite-turn {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes earth-slide-in {
+    from {
+      opacity: 0;
+      transform: translate3d(36px, 12px, 0) scale(0.96);
+    }
+  }
+
+  @keyframes earth-float {
+    50% {
+      transform: translateY(-8px);
+    }
+  }
+
+  @keyframes showcase-photo-in {
+    from {
+      opacity: 0;
+    }
+  }
+
+  @keyframes showcase-zoom {
+    from {
+      transform: scale(1.08);
+    }
+  }
+
+  @keyframes about-merge {
+    from {
+      opacity: 0.3;
+      transform: translate(var(--start-x), var(--start-y));
+    }
+  }
+
+  @keyframes about-core-in {
+    from {
+      opacity: 0;
+      transform: scale(0.3) rotate(-25deg);
+    }
+  }
+
+  @keyframes about-draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
 }
 
-.card-shadow {
-  box-shadow: 0 10px 30px rgb(8 22 34 / 0.35);
-}
-
-.card-shadow:hover {
-  box-shadow: 0 16px 40px rgb(8 22 34 / 0.55);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
+/* Animaciones ligadas al desplazamiento: solo donde hay soporte y sin movimiento reducido. */
+@custom-variant scroll-driven {
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      @slot;
+    }
   }
 }

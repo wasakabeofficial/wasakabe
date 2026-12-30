@@ -7,5 +7,5 @@ interface SurfaceCardProperties {
 }
 
 export function SurfaceCard({ children, as: CardElement = "div", className = "" }: SurfaceCardProperties) {
-  return <CardElement className={`card-shadow border border-outline bg-surface-card ${className}`}>{children}</CardElement>;
+  return <CardElement className={`shadow-card hover:shadow-card-hover border border-outline bg-surface-card ${className}`}>{children}</CardElement>;
 }

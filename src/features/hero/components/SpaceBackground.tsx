@@ -4,8 +4,8 @@ import { StarField } from "../../../common/components";
 export function SpaceBackground() {
   return (
     <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
-      <div className="space-nebula absolute inset-0" />
-      <div className="space-galaxy-band absolute -inset-[20%]" />
+      <div className="absolute inset-0 bg-nebula" />
+      <div className="absolute -inset-[20%] -rotate-[22deg] bg-galaxy-band blur-[20px]" />
       <StarField seed={53} quantity={240} />
     </div>
   );

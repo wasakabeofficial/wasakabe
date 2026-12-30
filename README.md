@@ -18,7 +18,7 @@ npm run dev
 ```
 src/application/   Arma la página y elige las implementaciones
 src/features/      Una carpeta por sección (components, constants, hooks, lib, types)
-src/common/        Componentes, constantes, utilidades y estilos compartidos
+src/common/        Componentes, constantes y utilidades compartidos
 ```
 
 Reglas:

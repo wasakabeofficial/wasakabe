@@ -8,7 +8,7 @@ interface SectionContainerProperties {
 }
 
 const TONE_CLASSES: Record<SectionContainerProperties["tone"], string> = {
-  grid: "bg-surface bg-grid-44",
+  grid: "bg-surface bg-grid bg-size-[44px_44px]",
   alternate: "bg-surface-alt",
 };
 
