@@ -1,23 +1,34 @@
-import { SectionContainer, SectionHeading, SurfaceCard } from "../../../common/components";
+import { useState } from "react";
+import { SectionContainer } from "../../../common/components";
 import { SECTION_ANCHORS } from "../../../common/constants";
 import { ABOUT_CONTENT, CAPABILITY_GROUPS } from "../constants/about-content";
-import { CapabilityGroupCard } from "./CapabilityGroupCard";
+import { AboutHeadline } from "./AboutHeadline";
+import { CapabilityDiagram } from "./CapabilityDiagram";
+import { CapabilityItem } from "./CapabilityItem";
 
 export function AboutSection() {
+  const [highlightedTitle, setHighlightedTitle] = useState<string | null>(null);
+
   return (
-    <SectionContainer anchor={SECTION_ANCHORS.about} tone="alternate" layoutClassName="grid grid-cols-1 items-start gap-12 lg:grid-cols-2">
-      <div className="flex flex-col gap-gutter-lg">
-        <SectionHeading eyebrow={ABOUT_CONTENT.eyebrow} title={ABOUT_CONTENT.title} />
-        <SurfaceCard className="rounded-lg p-gutter-lg">
-          <blockquote className="font-title text-title-lg text-pretty text-primary">{ABOUT_CONTENT.quote}</blockquote>
-        </SurfaceCard>
-        <p className="font-body text-body-lg text-pretty text-on-surface-variant">{ABOUT_CONTENT.description}</p>
+    <SectionContainer anchor={SECTION_ANCHORS.about} tone="alternate" layoutClassName="flex flex-col gap-16">
+      <AboutHeadline />
+      <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
+        <CapabilityDiagram groups={CAPABILITY_GROUPS} highlightedTitle={highlightedTitle} onHighlight={setHighlightedTitle} />
+        <div className="flex flex-col items-start gap-gutter-lg">
+          <p className="font-body text-body-lg text-pretty text-on-dark">{ABOUT_CONTENT.description}</p>
+          <ul className="flex w-full flex-col gap-gutter-sm">
+            {CAPABILITY_GROUPS.map((group) => (
+              <CapabilityItem key={group.title} group={group} isHighlighted={highlightedTitle === group.title} onHighlight={setHighlightedTitle} />
+            ))}
+          </ul>
+        </div>
       </div>
-      <div className="flex flex-col gap-gutter-lg">
-        {CAPABILITY_GROUPS.map((group) => (
-          <CapabilityGroupCard key={group.title} {...group} />
-        ))}
-      </div>
+      <blockquote className="mx-auto max-w-3xl text-center font-title text-title-lg text-pretty text-on-surface md:text-headline-lg-mobile">
+        <span aria-hidden="true" className="block font-condensed text-7xl leading-[0.7] text-warm-light">
+          “
+        </span>
+        {ABOUT_CONTENT.quote}
+      </blockquote>
     </SectionContainer>
   );
 }

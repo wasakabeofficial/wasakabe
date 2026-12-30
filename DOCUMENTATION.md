@@ -218,3 +218,19 @@ Al cambiar de servicio, la foto nueva aparece encima de la anterior sin que el f
 Se quita el horizonte del planeta que separaba las dos secciones, junto con la franja plana y las órbitas cortadas. La portada se apaga poco a poco y la foto de servicios aparece desde ella.
 
 2026-12-30 14:19 - Claude, a petición de Alan
+
+---
+
+## Nueva sección Nosotros
+
+Presenta a WASAKABE con el titular «Tres oficios. Una sola firma.» y un diagrama de tres círculos (tecnología, creatividad y negocio) que se juntan al bajar la página, con la marca en el cruce. Al pasar el puntero se resalta cada área. Se probó un titular en forma de pregunta con botón de contacto, pero se sentía como anuncio y se cambió.
+
+2026-12-30 14:33 - Claude, a petición de Alan
+
+---
+
+## Estilos solo con Tailwind
+
+Se eliminan las hojas de estilo sueltas: todo pasa a clases de Tailwind en cada componente. `styles.css` queda solo con el tema (colores, fuentes, fondos y animaciones) y los estilos del documento pasan a `index.html`.
+
+2026-12-30 14:33 - Claude, a petición de Alan
