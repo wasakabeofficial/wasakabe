@@ -64,7 +64,7 @@ export function ContactLetter({ subjects, status, onSubmit, onRestart }: Contact
           <div className="flex flex-col gap-gutter-lg border-t border-brand/15 pt-gutter-xl sm:flex-row sm:items-center sm:justify-between">
             <p className="font-body text-body-sm">
               {CONTACT_CONTENT.emailAlternative}{" "}
-              <a href={`mailto:${COMPANY.contactEmail}`} className="font-semibold break-all underline underline-offset-4">
+              <a href={`mailto:${COMPANY.contactEmail}`} className="inline-block font-semibold wrap-anywhere underline underline-offset-4">
                 {COMPANY.contactEmail}
               </a>
             </p>

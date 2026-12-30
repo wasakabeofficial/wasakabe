@@ -1,27 +1,32 @@
 import { BrandMark } from "../../../common/components";
 import { COMPANY } from "../../../common/constants";
-import { LEGAL_LINKS } from "../constants/legal-links";
+import { FOOTER_CONTENT } from "../constants/footer-content";
+import { LEGAL_DOCUMENTS } from "../constants/legal-documents";
 
 const CURRENT_YEAR = new Date().getFullYear();
 
+/* La navegación ya está arriba: aquí solo van la marca, los documentos y los derechos. */
 export function SiteFooter() {
   return (
-    <footer className="border-t border-on-brand/10 bg-night py-12">
-      <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-gutter-lg px-gutter-xl md:flex-row md:items-center">
-        <div className="flex flex-col gap-gutter-xs">
-          <BrandMark size="compact" />
-          <p className="font-label text-label-mono text-on-dark uppercase">{COMPANY.motto}</p>
-        </div>
-        <div className="flex flex-wrap items-center gap-gutter-lg font-body text-body-sm text-on-dark">
-          {LEGAL_LINKS.map((link) => (
-            <a key={link.anchor} href={`#${link.anchor}`} className="transition-colors hover:text-accent-light">
-              {link.label}
-            </a>
+    <footer className="border-t border-on-brand/10 bg-night">
+      <div className="mx-auto flex max-w-6xl flex-col items-center gap-gutter-lg px-gutter-xl py-gutter-xl text-center font-body text-body-sm lg:flex-row lg:justify-between lg:text-left">
+        <BrandMark size="compact" />
+        <ul aria-label={FOOTER_CONTENT.documentsLabel} className="flex flex-wrap justify-center gap-x-8 gap-y-gutter-sm text-on-dark">
+          {LEGAL_DOCUMENTS.map(({ title, address }) => (
+            <li key={title}>
+              {address ? (
+                <a href={address} className="py-1 transition-colors hover:text-accent-light">
+                  {title}
+                </a>
+              ) : (
+                title
+              )}
+            </li>
           ))}
-          <span>
-            © {CURRENT_YEAR} {COMPANY.name}
-          </span>
-        </div>
+        </ul>
+        <p className="text-on-surface-variant">
+          © {CURRENT_YEAR} {COMPANY.name}. {FOOTER_CONTENT.rights}
+        </p>
       </div>
     </footer>
   );

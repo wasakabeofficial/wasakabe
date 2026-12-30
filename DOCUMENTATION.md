@@ -288,3 +288,11 @@ Los artículos se leen de la tabla `blog_articles` y los mensajes del formulario
 El formulario es una carta sobre aéreo: se completan los espacios («Hola, soy… de…»), el asunto se elige con botones y un timbre con el monograma la remata. Al enviar, un avión de papel cruza la carta y deja el acuse. Debajo queda el correo como alternativa. Titular «¿Tu empresa tiene un proyecto?».
 
 2026-12-30 15:31 - Claude, a petición de Alan
+
+---
+
+## Nuevo pie de página
+
+Pie minimalista: la marca, «Aviso de Privacidad», «Términos y Condiciones» y los derechos reservados en una sola franja. No repite secciones ni servicios porque ya están en el menú. Los documentos aún no existen y se muestran como texto; al darles dirección en `legal-documents.ts` se vuelven enlaces. También se corrigió el correo de la carta de Contacto, que en celular se partía a media palabra.
+
+2026-12-30 15:51 - Claude, a petición de Alan
