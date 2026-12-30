@@ -178,6 +178,14 @@
     }
   }
 
+  --animate-equalizer: equalizer 1.3s ease-in-out infinite alternate;
+
+  @keyframes equalizer {
+    from {
+      scale: 1 0.35;
+    }
+  }
+
   @keyframes star-twinkle {
     50% {
       opacity: 0.12;

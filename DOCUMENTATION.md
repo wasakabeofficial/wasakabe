@@ -250,3 +250,11 @@ Las cuatro etapas suben como un despegue, unidas por una ruta punteada con un de
 Una pantalla sintoniza cada red con su logotipo y color, con un control remoto debajo. Cambia sola cada cinco segundos y se detiene mientras el visitante la usa. Titular «Estamos al aire.». Sustituye a un primer diseño de cuatro paneles.
 
 2026-12-30 14:45 - Claude, a petición de Alan
+
+---
+
+## Nueva sección Blog
+
+Portada de revista: un artículo destacado grande y dos apilados a la derecha (en celular, uno bajo otro). Cada tarjeta tiene una ilustración propia en movimiento, su color y su número. Titular «Ideas y reflexiones.». Como los artículos todavía no existen, cada tarjeta dice «Próximamente» en lugar de enlazar.
+
+2026-12-30 15:04 - Claude, a petición de Alan
