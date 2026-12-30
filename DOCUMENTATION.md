@@ -129,3 +129,27 @@ Se lleva el código de Stitch a las features de `src/`, con sus textos, colores,
 Commit y push de la arquitectura por features con el diseño aplicado a la rama `feature/modificaciones`.
 
 2026-12-30 13:12 - Claude, a petición de Alan
+
+---
+
+## Servicios orbitando el mundo en la portada
+
+El planeta del hero pasa a ser "Tu negocio", con los seis servicios en órbita y conectados a él. Se resaltan uno tras otro, se detienen al señalar uno y cada uno lleva a la sección de servicios.
+
+2026-12-30 13:24 - Claude, a petición de Alan
+
+---
+
+## Portada a pantalla completa con fondo de espacio
+
+El mundo y su órbita crecen hasta llenar la pantalla y la escena de ciudad con luna se cambia por un fondo de espacio: estrellas, nebulosa en los azules de la marca, órbitas lejanas y el horizonte de un planeta abajo.
+
+2026-12-30 13:32 - Claude, a petición de Alan
+
+---
+
+## Subida de la portada nueva
+
+Commit y push de la órbita de servicios y el fondo de espacio a la rama `feature/modificaciones`.
+
+2026-12-30 13:42 - Claude, a petición de Alan

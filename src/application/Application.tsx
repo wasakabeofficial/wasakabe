@@ -12,13 +12,14 @@ import { SERVICES, ServicesSection } from "../features/services";
 /* Raíz de composición: el único lugar que elige implementaciones y conecta unas features con otras. */
 const contactMessageSender = createMailClientContactMessageSender(COMPANY.contactEmail);
 const contactSubjects = [...SERVICES.map((service) => service.contactSubject), "Otro"];
+const heroHighlights = SERVICES.map((service) => ({ identifier: service.identifier, label: service.shortTitle, symbol: service.symbol }));
 
 export function Application() {
   return (
     <div className="flex min-h-screen flex-col">
       <NavigationBar />
       <main className="flex-1">
-        <HeroSection />
+        <HeroSection highlights={heroHighlights} />
         <ServicesSection />
         <AboutSection />
         <ProcessSection />

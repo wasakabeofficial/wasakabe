@@ -6,6 +6,8 @@ export const HERO_CONTENT = {
     "Desde pequeños negocios hasta medianas y grandes empresas: entendemos cómo funciona el tuyo y creamos la solución que necesita, en el área que la necesite.",
   primaryAction: "Cuéntanos tu proyecto",
   secondaryAction: "Ver qué hacemos",
+  orbitCenter: "Tu negocio",
+  orbitLabel: "Servicios que ofrecemos",
 } as const;
 
 export const PLANET_DESCRIPTION =
