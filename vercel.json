@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/aviso-de-privacidad", "destination": "/index.html" },
+    { "source": "/terminos-y-condiciones", "destination": "/index.html" }
+  ]
+}

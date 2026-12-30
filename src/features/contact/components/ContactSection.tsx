@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { DisplayHeading, SectionContainer } from "../../../common/components";
 import { SECTION_ANCHORS } from "../../../common/constants";
 import { CONTACT_CONTENT } from "../constants/contact-content";
@@ -9,9 +10,11 @@ import { ContactLetter } from "./ContactLetter";
 interface ContactSectionProperties {
   messageSender: ContactMessageSender;
   subjects: readonly ContactSubject[];
+  /** Aviso y aceptación que acompañan al formulario donde se piden los datos. */
+  consent: ReactNode;
 }
 
-export function ContactSection({ messageSender, subjects }: ContactSectionProperties) {
+export function ContactSection({ messageSender, subjects, consent }: ContactSectionProperties) {
   const { status, submitContactForm, startNewMessage } = useContactForm(messageSender);
 
   return (
@@ -20,7 +23,7 @@ export function ContactSection({ messageSender, subjects }: ContactSectionProper
         <DisplayHeading eyebrow={CONTACT_CONTENT.eyebrow} title={CONTACT_CONTENT.title} highlight={CONTACT_CONTENT.highlight} />
         <p className="max-w-xl text-center font-body text-body-lg text-pretty text-on-dark">{CONTACT_CONTENT.description}</p>
       </div>
-      <ContactLetter subjects={subjects} status={status} onSubmit={submitContactForm} onRestart={startNewMessage} />
+      <ContactLetter subjects={subjects} consent={consent} status={status} onSubmit={submitContactForm} onRestart={startNewMessage} />
     </SectionContainer>
   );
 }

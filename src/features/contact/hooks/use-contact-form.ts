@@ -5,7 +5,7 @@ export type ContactFormStatus = "idle" | "sending" | "sent" | "failed";
 
 function readContactMessage(form: HTMLFormElement): ContactMessage {
   const formData = new FormData(form);
-  const readField = (fieldName: keyof ContactMessage) => String(formData.get(fieldName) ?? "").trim();
+  const readField = (fieldName: string) => String(formData.get(fieldName) ?? "").trim();
 
   return {
     senderName: readField("senderName"),
@@ -13,6 +13,7 @@ function readContactMessage(form: HTMLFormElement): ContactMessage {
     emailAddress: readField("emailAddress"),
     subject: readField("subject"),
     body: readField("body"),
+    consentVersion: readField("consent"),
   };
 }
 

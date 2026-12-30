@@ -296,3 +296,29 @@ El formulario es una carta sobre aéreo: se completan los espacios («Hola, soy�
 Pie minimalista: la marca, «Aviso de Privacidad», «Términos y Condiciones» y los derechos reservados en una sola franja. No repite secciones ni servicios porque ya están en el menú. Los documentos aún no existen y se muestran como texto; al darles dirección en `legal-documents.ts` se vuelven enlaces. También se corrigió el correo de la carta de Contacto, que en celular se partía a media palabra.
 
 2026-12-30 15:51 - Claude, a petición de Alan
+
+---
+
+## Aviso de Privacidad y Términos y Condiciones
+
+Cada documento tiene su página (`/aviso-de-privacidad` y `/terminos-y-condiciones`, las rutas del sitio anterior) y el pie los enlaza. Hablan como empresa (WASAKABE, de usted), con domicilio en Monterrey, Nuevo León. Parten de los textos de `main`, puestos al día con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (DOF 20-03-2025, reformada el 14-11-2025) y ampliados: datos de clientes y facturación, datos tratados por cuenta de clientes, finalidades opcionales, derechos ARCO, servicios, propiedad intelectual, responsabilidad y controversias en Monterrey. El formulario muestra el aviso simplificado.
+
+Pendiente: revisión de un abogado, y la dirección completa y la razón social cuando existan (`src/features/legal/constants/legal-owner.ts`).
+
+2026-12-30 16:03 - Claude, a petición de Alan
+
+---
+
+## Casilla de aceptación en Contacto
+
+Antes de enviar hay que marcar «He leído y acepto el Aviso de Privacidad y los Términos y Condiciones»; sin ella el navegador no envía el mensaje. Va debajo del aviso simplificado. La base de datos todavía no guarda constancia de la aceptación.
+
+2026-12-30 16:06 - Claude, a petición de Alan
+
+---
+
+## Constancia de aceptación en Supabase
+
+Cada mensaje guarda la versión del aviso y los términos que la persona aceptó (`consent_version`); la fecha y hora ya las pone el servidor en `created_at`. La versión vive en `src/features/legal/constants/legal-version.ts` y hay que cambiarla cuando cambie un documento. El script `supabase/migrations/0004_contact_consent.sql` ya se ejecutó en Supabase y se comprobó: rechaza un mensaje sin versión y guarda uno con ella.
+
+2026-12-30 16:08 - Claude, a petición de Alan

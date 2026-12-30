@@ -14,6 +14,7 @@ export function createSupabaseContactMessageSender(): ContactMessageSender {
           email: message.emailAddress,
           subject: message.subject,
           message: message.body,
+          consent_version: message.consentVersion,
         }),
       });
     },

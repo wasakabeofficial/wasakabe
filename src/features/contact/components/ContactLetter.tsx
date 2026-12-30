@@ -1,4 +1,4 @@
-import type { FormEvent } from "react";
+import type { FormEvent, ReactNode } from "react";
 import { MaterialSymbol } from "../../../common/components";
 import { COMPANY } from "../../../common/constants";
 import { CONTACT_CONTENT, CONTACT_STATUS_MESSAGES } from "../constants/contact-content";
@@ -11,6 +11,7 @@ import { SubjectPicker } from "./SubjectPicker";
 
 interface ContactLetterProperties {
   subjects: readonly ContactSubject[];
+  consent: ReactNode;
   status: ContactFormStatus;
   onSubmit: (event: FormEvent<HTMLFormElement>) => void;
   onRestart: () => void;
@@ -19,7 +20,7 @@ interface ContactLetterProperties {
 const SENTENCE_CLASSES = "flex flex-wrap items-baseline gap-x-3 gap-y-gutter-md font-condensed text-[clamp(1.5rem,3vw,2.25rem)] leading-tight font-semibold";
 
 /* El formulario es una carta: se completan los espacios, se elige el tema y se envía. */
-export function ContactLetter({ subjects, status, onSubmit, onRestart }: ContactLetterProperties) {
+export function ContactLetter({ subjects, consent, status, onSubmit, onRestart }: ContactLetterProperties) {
   const isSent = status === "sent";
 
   return (
@@ -61,7 +62,9 @@ export function ContactLetter({ subjects, status, onSubmit, onRestart }: Contact
             <LetterBlank name="emailAddress" type="email" aria-label="Correo" placeholder="nombre@empresa.com" autoComplete="email" maxLength={254} />
           </div>
 
-          <div className="flex flex-col gap-gutter-lg border-t border-brand/15 pt-gutter-xl sm:flex-row sm:items-center sm:justify-between">
+          <div className="border-t border-brand/15 pt-gutter-xl font-body text-body-sm">{consent}</div>
+
+          <div className="flex flex-col gap-gutter-lg sm:flex-row sm:items-center sm:justify-between">
             <p className="font-body text-body-sm">
               {CONTACT_CONTENT.emailAlternative}{" "}
               <a href={`mailto:${COMPANY.contactEmail}`} className="inline-block font-semibold wrap-anywhere underline underline-offset-4">
