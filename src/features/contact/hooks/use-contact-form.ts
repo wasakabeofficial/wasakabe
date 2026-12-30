@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useState, type SubmitEvent } from "react";
 import type { ContactMessage, ContactMessageSender } from "../types/contact-message";
 
 export type ContactFormStatus = "idle" | "sending" | "sent" | "failed";
@@ -20,7 +20,7 @@ function readContactMessage(form: HTMLFormElement): ContactMessage {
 export function useContactForm(messageSender: ContactMessageSender) {
   const [status, setStatus] = useState<ContactFormStatus>("idle");
 
-  async function submitContactForm(event: FormEvent<HTMLFormElement>) {
+  async function submitContactForm(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
     setStatus("sending");

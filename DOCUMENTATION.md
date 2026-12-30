@@ -322,3 +322,19 @@ Antes de enviar hay que marcar «He leído y acepto el Aviso de Privacidad y los
 Cada mensaje guarda la versión del aviso y los términos que la persona aceptó (`consent_version`); la fecha y hora ya las pone el servidor en `created_at`. La versión vive en `src/features/legal/constants/legal-version.ts` y hay que cambiarla cuando cambie un documento. El script `supabase/migrations/0004_contact_consent.sql` ya se ejecutó en Supabase y se comprobó: rechaza un mensaje sin versión y guarda uno con ella.
 
 2026-12-30 16:08 - Claude, a petición de Alan
+
+---
+
+## Tipo del envío del formulario
+
+El formulario de Contacto usaba `FormEvent`, marcado como obsoleto en los tipos de React 19; ahora usa `SubmitEvent`. Se revisó el resto de `src` y no quedan APIs obsoletas.
+
+2026-12-30 16:31 - Claude, a petición de Alan
+
+---
+
+## Aviso de APIs obsoletas en ESLint
+
+`npm run lint` ahora falla si el código usa un tipo o API marcado como `@deprecated` (regla `@typescript-eslint/no-deprecated`, que lee los tipos del proyecto).
+
+2026-12-30 16:34 - Claude, a petición de Alan

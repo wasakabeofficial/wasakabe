@@ -1,4 +1,4 @@
-import type { FormEvent, ReactNode } from "react";
+import type { ReactNode, SubmitEvent } from "react";
 import { MaterialSymbol } from "../../../common/components";
 import { COMPANY } from "../../../common/constants";
 import { CONTACT_CONTENT, CONTACT_STATUS_MESSAGES } from "../constants/contact-content";
@@ -13,7 +13,7 @@ interface ContactLetterProperties {
   subjects: readonly ContactSubject[];
   consent: ReactNode;
   status: ContactFormStatus;
-  onSubmit: (event: FormEvent<HTMLFormElement>) => void;
+  onSubmit: (event: SubmitEvent<HTMLFormElement>) => void;
   onRestart: () => void;
 }
 
