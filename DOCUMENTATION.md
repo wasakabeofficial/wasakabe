@@ -258,3 +258,33 @@ Una pantalla sintoniza cada red con su logotipo y color, con un control remoto d
 Portada de revista: un artículo destacado grande y dos apilados a la derecha (en celular, uno bajo otro). Cada tarjeta tiene una ilustración propia en movimiento, su color y su número. Titular «Ideas y reflexiones.». Como los artículos todavía no existen, cada tarjeta dice «Próximamente» en lugar de enlazar.
 
 2026-12-30 15:04 - Claude, a petición de Alan
+
+---
+
+## Blog con el diseño de Servicios
+
+El Blog ahora es un escaparate como el de Servicios: foto de fondo, artículo elegido a la izquierda y carrusel con los demás. El diseño se comparte entre ambas secciones (`common/components/showcase`).
+
+Fotos de Unsplash (Unsplash License), en `public/images/blog/`:
+
+- hexagonal-architecture.jpg: https://unsplash.com/photos/CtuF0Mxid1A
+- ai-agents.jpg: https://unsplash.com/photos/I2JGk3dWD-o
+- audio-mixing.jpg: https://unsplash.com/photos/E6TuskUaD4c
+
+2026-12-30 15:18 - Claude, a petición de Alan
+
+---
+
+## Blog y contacto conectados a Supabase
+
+Los artículos se leen de la tabla `blog_articles` y los mensajes del formulario se guardan en `contact_messages`. Hay que ejecutar `supabase/migrations/0003_blog_and_contact.sql` en el SQL Editor de Supabase y tener `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY` en `.env` (ver `.env.example`). Si Supabase no responde, el Blog muestra los tres artículos de respaldo y el formulario pide escribir por correo. Los mensajes ya no abren la aplicación de correo del visitante: se consultan en Supabase.
+
+2026-12-30 15:18 - Claude, a petición de Alan
+
+---
+
+## Nueva sección Contacto
+
+El formulario es una carta sobre aéreo: se completan los espacios («Hola, soy… de…»), el asunto se elige con botones y un timbre con el monograma la remata. Al enviar, un avión de papel cruza la carta y deja el acuse. Debajo queda el correo como alternativa. Titular «¿Tu empresa tiene un proyecto?».
+
+2026-12-30 15:31 - Claude, a petición de Alan

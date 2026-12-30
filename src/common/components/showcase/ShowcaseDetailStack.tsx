@@ -1,28 +1,30 @@
 import type { Ref } from "react";
-import { SHOWCASE_CONTENT } from "../constants/showcase-content";
-import type { Service } from "../types/service";
-import { ServiceDetail } from "./ServiceDetail";
+import type { ShowcaseSlide } from "../../types";
+import { ShowcaseDetail } from "./ShowcaseDetail";
 
-interface ServiceDetailStackProperties {
-  services: readonly Service[];
+interface ShowcaseDetailStackProperties {
+  heading: string;
+  slides: readonly ShowcaseSlide[];
   activeIndex: number;
   containerReference: Ref<HTMLDivElement>;
 }
 
 /* Todos los detalles ocupan el mismo lugar: se funden entre sí y la sección no cambia de alto. */
-export function ServiceDetailStack({ services, activeIndex, containerReference }: ServiceDetailStackProperties) {
+export function ShowcaseDetailStack({ heading, slides, activeIndex, containerReference }: ShowcaseDetailStackProperties) {
   return (
     <div ref={containerReference} tabIndex={-1} className="flex flex-col gap-gutter-lg outline-none">
       <h2 className="flex items-center gap-gutter-md font-label text-label-mono text-accent-light uppercase">
         <span aria-hidden="true" className="h-px w-10 bg-accent-light" />
-        {SHOWCASE_CONTENT.title}
+        {heading}
       </h2>
       <p aria-live="polite" className="sr-only">
-        {services[activeIndex].title}
+        {slides[activeIndex].title}
       </p>
       <div className="grid">
-        {services.map((service, index) => (
-          <ServiceDetail key={service.identifier} service={service} isActive={index === activeIndex} />
+        {slides.map((slide, index) => (
+          <ShowcaseDetail key={slide.identifier} isActive={index === activeIndex}>
+            {slide.detail}
+          </ShowcaseDetail>
         ))}
       </div>
     </div>

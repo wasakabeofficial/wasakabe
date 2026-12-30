@@ -3,14 +3,23 @@ import type { ContactFormStatus } from "../hooks/use-contact-form";
 
 export const CONTACT_CONTENT = {
   eyebrow: "Contacto",
-  title: "¿Tu empresa tiene un proyecto?",
+  title: "¿Tu empresa tiene",
+  highlight: "un proyecto?",
   description: "Cuéntanos qué necesitas y te respondemos a la brevedad.",
+  recipient: `Para: ${COMPANY.name}`,
+  greeting: "Hola, soy",
+  companyConnector: "de",
+  subjectLegend: "Quiero hablar sobre",
+  replyRequest: "Respóndanme a",
+  emailAlternative: "También puedes escribirnos a",
   submitLabel: "Enviar mensaje",
+  restartLabel: "Escribir otro mensaje",
 } as const;
 
-/* No se afirma "recibimos tu mensaje": hasta que el visitante lo envía desde su correo, no llega nada. */
+/* "Recibimos tu mensaje" solo se dice cuando Supabase ya lo guardó. */
 export const CONTACT_STATUS_MESSAGES: Record<ContactFormStatus, string> = {
   idle: "",
-  sent: `Revisa tu aplicación de correo y envía el mensaje. Si no se abrió, escríbenos a ${COMPANY.contactEmail}.`,
-  failed: `No pudimos abrir tu correo. Escríbenos a ${COMPANY.contactEmail}.`,
+  sending: "Enviando…",
+  sent: "¡Gracias! Recibimos tu mensaje y te responderemos pronto.",
+  failed: `No pudimos enviar tu mensaje. Escríbenos a ${COMPANY.contactEmail}.`,
 };

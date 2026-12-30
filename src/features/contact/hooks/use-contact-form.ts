@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from "react";
 import type { ContactMessage, ContactMessageSender } from "../types/contact-message";
 
-export type ContactFormStatus = "idle" | "sent" | "failed";
+export type ContactFormStatus = "idle" | "sending" | "sent" | "failed";
 
 function readContactMessage(form: HTMLFormElement): ContactMessage {
   const formData = new FormData(form);
@@ -21,13 +21,17 @@ export function useContactForm(messageSender: ContactMessageSender) {
 
   async function submitContactForm(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    const form = event.currentTarget;
+    setStatus("sending");
     try {
-      await messageSender.send(readContactMessage(event.currentTarget));
+      await messageSender.send(readContactMessage(form));
+      form.reset();
       setStatus("sent");
-    } catch {
+    } catch (failure) {
+      console.error("Contacto: no se pudo enviar el mensaje.", failure);
       setStatus("failed");
     }
   }
 
-  return { status, submitContactForm };
+  return { status, submitContactForm, startNewMessage: () => setStatus("idle") };
 }

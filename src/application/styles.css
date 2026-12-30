@@ -12,6 +12,7 @@
   --color-accent-light: #7cc4e8;
   --color-on-accent-light: #081622;
   --color-warm-light: #f4d9a0;
+  --color-paper: #f6f1e6;
   --color-surface: #112838;
   --color-on-surface: #ffffff;
   --color-surface-alt: #0c1f2d;
@@ -84,13 +85,11 @@
   --text-label-sm--letter-spacing: 1px;
   --text-label-sm--font-weight: 500;
 
-  --shadow-card: 0 10px 30px rgb(8 22 34 / 0.35);
-  --shadow-card-hover: 0 16px 40px rgb(8 22 34 / 0.55);
-
   --background-image-grid:
     linear-gradient(to right, rgb(124 196 232 / 0.055) 1px, transparent 1px),
     linear-gradient(to bottom, rgb(124 196 232 / 0.055) 1px, transparent 1px);
   --background-image-scanlines: repeating-linear-gradient(to bottom, rgb(255 255 255 / 0.045) 0 1px, transparent 1px 4px);
+  --background-image-airmail: repeating-linear-gradient(135deg, #3a6e8f 0 16px, transparent 16px 24px, #d9a94f 24px 40px, transparent 40px 48px);
   --background-image-nebula:
     radial-gradient(ellipse 45% 65% at 74% 46%, rgb(29 67 92 / 0.9), transparent 70%),
     radial-gradient(ellipse 35% 35% at 94% 12%, rgb(124 196 232 / 0.18), transparent 70%),
@@ -178,11 +177,13 @@
     }
   }
 
-  --animate-equalizer: equalizer 1.3s ease-in-out infinite alternate;
+  --animate-plane-flight: plane-flight 0.9s cubic-bezier(0.2, 0, 0, 1) both;
 
-  @keyframes equalizer {
+  @keyframes plane-flight {
     from {
-      scale: 1 0.35;
+      opacity: 0;
+      translate: -16rem 6rem;
+      rotate: -28deg;
     }
   }
 

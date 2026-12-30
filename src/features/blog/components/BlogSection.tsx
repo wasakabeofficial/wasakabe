@@ -1,20 +1,30 @@
-import { DisplayHeading, SectionContainer } from "../../../common/components";
+import { Showcase } from "../../../common/components";
 import { SECTION_ANCHORS } from "../../../common/constants";
-import { ARTICLES, BLOG_CONTENT } from "../constants/articles";
-import { ArticleCard } from "./ArticleCard";
+import { useCarouselSelection } from "../../../common/hooks";
+import { BLOG_CONTENT } from "../constants/articles";
+import { useArticles } from "../hooks/use-articles";
+import { ArticleDetail } from "./ArticleDetail";
 
-/* Portada de revista: el destacado ocupa la izquierda y los demás se apilan a la derecha. */
 export function BlogSection() {
+  const articles = useArticles();
+  const selection = useCarouselSelection(articles.length);
+  const slides = articles.map((article) => ({
+    identifier: article.identifier,
+    image: article.image,
+    cardTitle: article.category,
+    title: article.title,
+    detail: <ArticleDetail article={article} />,
+  }));
+
   return (
-    <SectionContainer anchor={SECTION_ANCHORS.blog} tone="grid" layoutClassName="flex flex-col gap-16">
-      <DisplayHeading eyebrow={BLOG_CONTENT.eyebrow} title={BLOG_CONTENT.title} highlight={BLOG_CONTENT.highlight} />
-      <ul className="grid grid-cols-1 gap-gutter-lg md:grid-cols-2 lg:grid-cols-12">
-        {ARTICLES.map((article, index) => (
-          <li key={article.identifier} className={index === 0 ? "md:col-span-2 lg:col-span-7 lg:row-span-2" : "lg:col-span-5"}>
-            <ArticleCard article={article} position={index + 1} isFeatured={index === 0} />
-          </li>
-        ))}
-      </ul>
-    </SectionContainer>
+    <Showcase
+      anchor={SECTION_ANCHORS.blog}
+      heading={BLOG_CONTENT.heading}
+      slides={slides}
+      selection={selection}
+      previousLabel={BLOG_CONTENT.previousLabel}
+      nextLabel={BLOG_CONTENT.nextLabel}
+      tone="alternate"
+    />
   );
 }

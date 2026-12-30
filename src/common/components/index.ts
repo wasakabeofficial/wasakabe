@@ -5,5 +5,4 @@ export { ButtonLink } from "./ButtonLink";
 export { DisplayHeading } from "./DisplayHeading";
 export { MaterialSymbol } from "./MaterialSymbol";
 export { SectionContainer } from "./SectionContainer";
-export { SectionHeading } from "./SectionHeading";
-export { SurfaceCard } from "./SurfaceCard";
+export { Showcase, ShowcaseAction } from "./showcase";

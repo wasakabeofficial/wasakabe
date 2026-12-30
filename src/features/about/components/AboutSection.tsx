@@ -9,7 +9,7 @@ export function AboutSection() {
   const [highlightedTitle, setHighlightedTitle] = useState<string | null>(null);
 
   return (
-    <SectionContainer anchor={SECTION_ANCHORS.about} tone="alternate" layoutClassName="flex flex-col gap-16">
+    <SectionContainer anchor={SECTION_ANCHORS.about} tone="alternate" layoutClassName="flex flex-col gap-16 overflow-x-clip">
       <DisplayHeading eyebrow={ABOUT_CONTENT.eyebrow} title={ABOUT_CONTENT.title} highlight={ABOUT_CONTENT.highlight} />
       <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
         <CapabilityDiagram groups={CAPABILITY_GROUPS} highlightedTitle={highlightedTitle} onHighlight={setHighlightedTitle} />
