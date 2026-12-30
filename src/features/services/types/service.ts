@@ -5,4 +5,6 @@ export interface Service {
   contactSubject: string;
   description: string;
   symbol: string;
+  /** Fotografía del servicio, servida desde public/. */
+  image: string;
 }

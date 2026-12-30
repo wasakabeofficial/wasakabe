@@ -1,4 +1,5 @@
 import { COMPANY } from "../common/constants";
+import { buildServiceAnchor } from "../common/lib";
 import { AboutSection } from "../features/about";
 import { BlogSection } from "../features/blog";
 import { ChannelsSection } from "../features/channels";
@@ -12,7 +13,12 @@ import { SERVICES, ServicesSection } from "../features/services";
 /* Raíz de composición: el único lugar que elige implementaciones y conecta unas features con otras. */
 const contactMessageSender = createMailClientContactMessageSender(COMPANY.contactEmail);
 const contactSubjects = [...SERVICES.map((service) => service.contactSubject), "Otro"];
-const heroHighlights = SERVICES.map((service) => ({ identifier: service.identifier, label: service.shortTitle, symbol: service.symbol }));
+const heroHighlights = SERVICES.map((service) => ({
+  identifier: service.identifier,
+  label: service.shortTitle,
+  symbol: service.symbol,
+  anchor: buildServiceAnchor(service.identifier),
+}));
 
 export function Application() {
   return (

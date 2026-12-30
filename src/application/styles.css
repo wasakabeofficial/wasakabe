@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "../common/styles/space.css";
 
 /* Tokens tomados de la configuración del diseño de Stitch. */
 @theme {
@@ -40,6 +41,7 @@
   --font-body: "Geist", sans-serif;
   --font-label: "JetBrains Mono", monospace;
   --font-wordmark: "Michroma", "Sora", sans-serif;
+  --font-condensed: "Oswald", "Sora", sans-serif;
 
   --text-display-lg: 52px;
   --text-display-lg--line-height: 58px;

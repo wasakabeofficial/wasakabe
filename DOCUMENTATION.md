@@ -161,3 +161,60 @@ Commit y push de la órbita de servicios y el fondo de espacio a la rama `featur
 El cuadro azul con las letras WK se cambia por el monograma de la marca, redibujado como vector en metal con biseles a partir de `public/images/logo.png`. El nombre usa una tipografía extendida parecida a la del logo original, con una línea de acento en el azul de la paleta (el original es roja). Se ve igual en el encabezado y en el pie.
 
 2026-12-30 13:45 - Claude, a petición de Alan
+
+---
+
+## Servicios a juego con la portada
+
+La sección de servicios continúa la escena espacial: estrellas, nebulosa y órbitas sin corte con la portada, título centrado a dos tonos y tarjetas con el mismo nodo circular de la órbita y el horizonte de un planeta. Al pasar sobre una tarjeta se enciende como el nodo activo, y cada icono de la órbita lleva ahora a la tarjeta de su servicio. Las estrellas, los movimientos y las anclas compartidas pasaron a `common`.
+
+2026-12-30 13:50 - Claude, a petición de Alan
+
+---
+
+## Fondo de servicios en el color principal
+
+El fondo de la sección de servicios pasa a ser el color principal de la marca, #112838, liso: se quitaron el degradado y la nebulosa. Se conservan las estrellas y las órbitas que la ligan con la portada.
+
+2026-12-30 13:54 - Claude, a petición de Alan
+
+---
+
+## Fondo de servicios liso, como la barra de navegación
+
+Se quitan las estrellas y las órbitas del fondo de servicios: queda el mismo color liso de la barra de navegación, #112838. La relación con la portada se mantiene en el título, las tarjetas y sus nodos.
+
+2026-12-30 13:55 - Claude, a petición de Alan
+
+---
+
+## Servicios como escaparate con fotografías
+
+Siguiendo una referencia que compartió Alan, la foto del servicio elegido llena la sección, su detalle va a la izquierda y los tres siguientes aparecen como tarjetas verticales, con flechas, barra de avance y número. Cada icono de la órbita de la portada elige su servicio. Reemplaza a las tarjetas en cuadrícula. Los títulos de esta sección usan la tipografía Oswald.
+
+Fotos de Unsplash (Unsplash License), en `public/images/services/`:
+
+- digital-development.jpg: https://unsplash.com/photos/8qEB0fTe9Vw
+- intelligence-data-cloud.jpg: https://unsplash.com/photos/M5tzZtFCOfs
+- cybersecurity.jpg: https://unsplash.com/photos/9SoCnyQmkzI
+- creative-production.jpg: https://unsplash.com/photos/Wnly2mV4YKw
+- consulting-training.jpg: https://unsplash.com/photos/SvYifX5HkeQ
+- administration-operation.jpg: https://unsplash.com/photos/G90H3ylKC7E
+
+2026-12-30 14:06 - Claude, a petición de Alan
+
+---
+
+## Transición suave entre servicios
+
+Al cambiar de servicio, la foto nueva aparece encima de la anterior sin que el fondo se apague, el texto se funde sin que la sección cambie de alto y las tarjetas se deslizan juntas, también al dar la vuelta del último al primero.
+
+2026-12-30 14:10 - Claude, a petición de Alan
+
+---
+
+## Unión entre la portada y servicios
+
+Se quita el horizonte del planeta que separaba las dos secciones, junto con la franja plana y las órbitas cortadas. La portada se apaga poco a poco y la foto de servicios aparece desde ella.
+
+2026-12-30 14:19 - Claude, a petición de Alan

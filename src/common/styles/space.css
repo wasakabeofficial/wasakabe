@@ -1,0 +1,59 @@
+/* Movimientos del tema espacial, compartidos por la portada y los servicios. */
+@keyframes star-twinkle {
+  50% {
+    opacity: 0.12;
+  }
+}
+
+@keyframes orbit-ring-turn {
+  to {
+    stroke-dashoffset: -36;
+  }
+}
+
+@keyframes orbit-line-flow {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+
+@keyframes satellite-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.star-twinkle {
+  animation: star-twinkle 4s ease-in-out infinite;
+}
+
+.orbit-ring {
+  stroke-dasharray: 3 9;
+  animation: orbit-ring-turn 3s linear infinite;
+}
+
+.orbit-flow {
+  stroke-dasharray: 6 8;
+  animation: orbit-line-flow 1s linear infinite;
+}
+
+/* Los satélites giran alrededor del centro de un viewBox de 100 x 100. */
+.satellite-turn {
+  transform-origin: 50px 50px;
+  animation: satellite-turn 48s linear infinite;
+}
+
+.satellite-turn-reverse {
+  transform-origin: 50px 50px;
+  animation: satellite-turn 80s linear infinite reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .star-twinkle,
+  .orbit-ring,
+  .orbit-flow,
+  .satellite-turn,
+  .satellite-turn-reverse {
+    animation: none;
+  }
+}

@@ -1,4 +1,5 @@
 export { BrandMark } from "./BrandMark";
+export { StarField } from "./StarField";
 export { ButtonLink } from "./ButtonLink";
 export { MaterialSymbol } from "./MaterialSymbol";
 export { SectionContainer } from "./SectionContainer";

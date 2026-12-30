@@ -8,6 +8,7 @@ export const SERVICES: readonly Service[] = [
     contactSubject: "Desarrollo digital",
     description: "Software a la medida, páginas web, tiendas en línea, aplicaciones móviles y sistemas de gestión (ERP, CRM, punto de venta).",
     symbol: "code",
+    image: "/images/services/digital-development.jpg",
   },
   {
     identifier: "intelligence-data-cloud",
@@ -16,6 +17,7 @@ export const SERVICES: readonly Service[] = [
     contactSubject: "IA, datos y nube",
     description: "Automatización con IA, tableros de indicadores y servicios en la nube.",
     symbol: "hub",
+    image: "/images/services/intelligence-data-cloud.jpg",
   },
   {
     identifier: "cybersecurity",
@@ -24,6 +26,7 @@ export const SERVICES: readonly Service[] = [
     contactSubject: "Ciberseguridad",
     description: "Monitoreo de infraestructura, escaneo de seguridad y hardening.",
     symbol: "shield_lock",
+    image: "/images/services/cybersecurity.jpg",
   },
   {
     identifier: "creative-production",
@@ -32,6 +35,7 @@ export const SERVICES: readonly Service[] = [
     contactSubject: "Creatividad y producción",
     description: "Dirección creativa, producción audiovisual, identidad de marca y fotografía de producto y eventos.",
     symbol: "movie",
+    image: "/images/services/creative-production.jpg",
   },
   {
     identifier: "consulting-training",
@@ -40,6 +44,7 @@ export const SERVICES: readonly Service[] = [
     contactSubject: "Consultoría y capacitación",
     description: "Estrategia de negocio, mejora de procesos, gestión de proyectos y formación de equipos.",
     symbol: "school",
+    image: "/images/services/consulting-training.jpg",
   },
   {
     identifier: "administration-operation",
@@ -48,5 +53,6 @@ export const SERVICES: readonly Service[] = [
     contactSubject: "Administración y operación",
     description: "Finanzas, contabilidad e impuestos, recursos humanos, legal y protección de datos, compras, inventarios y logística.",
     symbol: "business_center",
+    image: "/images/services/administration-operation.jpg",
   },
 ];

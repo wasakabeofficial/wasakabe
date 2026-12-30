@@ -1,5 +1,4 @@
 import { MaterialSymbol } from "../../../common/components";
-import { SECTION_ANCHORS } from "../../../common/constants";
 import type { OrbitPosition } from "../lib/calculate-orbit-position";
 import type { HeroHighlight } from "../types/hero-highlight";
 
@@ -18,7 +17,7 @@ export function OrbitNode({ highlight, position, isActive, onActivate, onRelease
       style={{ left: `${position.horizontalPercent}%`, top: `${position.verticalPercent}%` }}
     >
       <a
-        href={`#${SECTION_ANCHORS.services}`}
+        href={`#${highlight.anchor}`}
         onPointerEnter={onActivate}
         onPointerLeave={onRelease}
         onFocus={onActivate}
