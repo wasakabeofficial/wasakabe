@@ -242,3 +242,11 @@ Se eliminan las hojas de estilo sueltas: todo pasa a clases de Tailwind en cada 
 Las cuatro etapas suben como un despegue, unidas por una ruta punteada con un destello que la recorre; la última es el destino. Titular «Del diagnóstico al despegue.», que ahora comparte componente con el de Nosotros. En celular las etapas se apilan unidas por una línea.
 
 2026-12-30 14:37 - Claude, a petición de Alan
+
+---
+
+## Nueva sección Canal
+
+Una pantalla sintoniza cada red con su logotipo y color, con un control remoto debajo. Cambia sola cada cinco segundos y se detiene mientras el visitante la usa. Titular «Estamos al aire.». Sustituye a un primer diseño de cuatro paneles.
+
+2026-12-30 14:45 - Claude, a petición de Alan

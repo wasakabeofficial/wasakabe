@@ -1,5 +1,5 @@
+import { useHighlightCycle } from "../../../common/hooks";
 import { HERO_CONTENT } from "../constants/hero-content";
-import { useHighlightCycle } from "../hooks/use-highlight-cycle";
 import { calculateOrbitPosition } from "../lib/calculate-orbit-position";
 import type { HeroHighlight } from "../types/hero-highlight";
 import { OrbitNode } from "./OrbitNode";

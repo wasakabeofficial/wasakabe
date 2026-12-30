@@ -18,5 +18,5 @@ export function useHighlightCycle(itemCount: number, intervalMilliseconds: numbe
   };
   const release = () => setIsPaused(false);
 
-  return { activeIndex, activate, release };
+  return { activeIndex, isPaused, activate, release };
 }

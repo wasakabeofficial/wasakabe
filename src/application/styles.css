@@ -90,6 +90,7 @@
   --background-image-grid:
     linear-gradient(to right, rgb(124 196 232 / 0.055) 1px, transparent 1px),
     linear-gradient(to bottom, rgb(124 196 232 / 0.055) 1px, transparent 1px);
+  --background-image-scanlines: repeating-linear-gradient(to bottom, rgb(255 255 255 / 0.045) 0 1px, transparent 1px 4px);
   --background-image-nebula:
     radial-gradient(ellipse 45% 65% at 74% 46%, rgb(29 67 92 / 0.9), transparent 70%),
     radial-gradient(ellipse 35% 35% at 94% 12%, rgb(124 196 232 / 0.18), transparent 70%),
@@ -153,6 +154,27 @@
     from {
       opacity: 0;
       transform: translateY(3rem);
+    }
+  }
+
+  --animate-channel-tune: channel-tune 0.5s ease-out both;
+  --animate-channel-progress: channel-progress 5s linear both;
+
+  /* Encendido de pantalla: una línea brillante que se abre. */
+  @keyframes channel-tune {
+    from {
+      scale: 1 0.01;
+      filter: brightness(4);
+    }
+    55% {
+      scale: 1 1.02;
+      filter: brightness(1.6);
+    }
+  }
+
+  @keyframes channel-progress {
+    from {
+      scale: 0 1;
     }
   }
 
